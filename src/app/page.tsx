@@ -56,7 +56,7 @@ export default function Home() {
                   <span className="accent text-lion">shipped.</span>
                 </>
               }
-              lead="Our own app and AI set-ups for teams in Cork and beyond."
+              lead="Our own app, and AI set-ups for teams in Cork."
             />
             <ButtonLink href="/work" variant="secondary">
               See all the work
