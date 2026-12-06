@@ -8,7 +8,7 @@ import ProcessSteps from "@/components/ProcessSteps";
 import ProjectCards from "@/components/ProjectCards";
 import SectionHeading from "@/components/SectionHeading";
 import ServicePackages from "@/components/ServicePackages";
-import { SERVICES, VAT_NOTE } from "@/lib/constants";
+import { PRICE_NOTE, SERVICES, VAT_NOTE } from "@/lib/constants";
 import { pageMetadata } from "@/lib/metadata";
 import { SERVICE_PAGES, servicePage } from "@/lib/service-pages";
 import { breadcrumbs, faqPage, serviceNode } from "@/lib/structured-data";
@@ -94,7 +94,7 @@ export default async function ServiceDetailPage({ params }: Props) {
                 {page.pricesHeading}
               </h2>
               <p className="mt-4 leading-relaxed text-ink-soft">
-                Fixed quote in writing before any work starts. {VAT_NOTE}
+                {PRICE_NOTE} {VAT_NOTE}
               </p>
               <h3 className="eyebrow mt-8 text-ink-muted">
                 What&apos;s covered

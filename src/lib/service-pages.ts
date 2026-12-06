@@ -40,12 +40,12 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
   {
     id: "websites",
     path: "/services/websites",
-    metaTitle: "Web Design for Small Businesses: €995, Care Included | RL Labs",
+    metaTitle: "Web Design for Small Businesses: €995 + €49 a Month Care | RL Labs",
     metaDescription:
-      "Business websites of up to six pages for €995, built for phones and Google, with care at €49 a month included, a written quote and a site you own. Free first chat.",
+      "Business websites of up to six pages for €995, built for phones and Google, with care at €49 a month with every website, a written quote and a site you own. Free first chat.",
     heading: ["Web design for small businesses", "all over Ireland."],
     intro:
-      "We're based in Cork and build websites for local businesses all over Ireland: trades, accountants, engineers, restaurants and any other small business. You get a fast site of up to six pages that works on phones, shows up properly on Google and makes it easy for customers to get in touch. Care is included, so it stays online and up to date.",
+      "We're based in Cork and build websites for local businesses all over Ireland: trades, accountants, engineers, restaurants and any other small business. You get a fast site of up to six pages that works on phones, shows up properly on Google and makes it easy for customers to get in touch. Care at €49 a month comes with every website, so it stays online and up to date.",
     serviceName: "Small business web design",
     serviceType: "Web design",
     pricesHeading: "Business website price",
@@ -88,7 +88,7 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
           "A business website of up to six pages is €995 to set up. Every website also has care at €49 a month, which covers hosting, domain renewal, security updates, backups and up to 30 minutes of changes a month. We're not registered for VAT, so no VAT is added.",
       },
       {
-        question: "Is care really included in every website?",
+        question: "Is care really part of every website?",
         answer:
           "Yes. Care is €49 a month and comes with every website. It covers hosting, domain renewal, security updates, backups and up to 30 minutes of changes a month.",
       },
@@ -100,7 +100,7 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
       {
         question: "Do I own my website and domain?",
         answer:
-          "Yes. Your domain is registered in your name, and the content and design are yours. If you ever want to move on, we'll hand over everything you need to move the site.",
+          "Yes. Your domain is registered in your name, and the content and design are yours. Care runs month to month, with no minimum term. If you leave, we hand everything over: your domain and content are always in your name.",
       },
       {
         question: "Can you redesign or update my existing website?",
@@ -122,7 +122,7 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
       "Club websites from €395 that work with Foireann, Clubforce, ClubZap, Sportlomo and tee booking, looked after for €49 a month. First 3 clubs pay no set-up fee.",
     heading: ["A club website that", "stays alive."],
     intro:
-      "We build websites for GAA, rugby, soccer and other clubs, and for golf clubs. They work with what your club already uses, and for €49 a month a named local person looks after them, so they don't go stale when a volunteer moves on.",
+      "We build websites for GAA, rugby, soccer and other clubs, and for golf clubs. They work with what your club already uses, and for €49 a month we look after them, so they don't go stale when a volunteer moves on.",
     serviceName: "Club website design and care",
     serviceType: "Web design for sports clubs",
     pricesHeading: "Club website prices",
@@ -136,32 +136,32 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
       {
         question: "How much does a club website cost?",
         answer:
-          "A club website is €395 to set up, and a golf club website is €1,250. Every website has care at €49 a month, and clubs can pay it yearly for €588. The first 3 clubs pay no set-up fee. We're not registered for VAT, so no VAT is added.",
+          "A club website is €395 to set up, and a golf club website is €1,250. Every website has care at €49 a month, and clubs can pay it yearly for €588. We're not registered for VAT, so no VAT is added.",
       },
       {
         question: "What does the €49 a month cover?",
         answer:
-          "Hosting, domain renewal, security updates, backups and up to 30 minutes of changes a month. It's included with every website, and a named local person looks after it.",
+          "Hosting, domain renewal, security updates, backups and up to 30 minutes of changes a month. It comes with every website, and Levent, our founder, looks after it personally. Care runs month to month, with no minimum term. If you leave, we hand everything over: your domain and content are always in your name.",
       },
       {
         question: "What happens when our committee changes?",
         answer:
-          "Nothing breaks. The site doesn't depend on one volunteer, because we look after the hosting, the domain renewal, the security updates and the backups. A new PRO or secretary can post news without having to learn how it all works.",
+          "Nothing breaks. The site doesn't depend on one volunteer, because we look after the hosting, the domain renewal, the security updates and the backups. A new PRO or secretary just sends us the news, results and photos, and we post them as part of your 30 minutes of changes a month.",
       },
       {
         question: "What does the golf club package include?",
         answer:
-          "A golf club website is €1,250 to set up. It has more pages than a standard club site, including course and visitor pages, and a link to your tee-booking system, such as BRS Golf or another provider.",
+          "A golf club website is €1,250 to set up. It includes course, visitor and green-fee pages, plus your tee-booking link, such as BRS Golf or another provider.",
       },
       {
         question: "What does being a founding club involve?",
         answer:
-          "The first 3 clubs pay no set-up fee, in return for being a case study. We'll agree exactly what that involves in your written quote, before any work starts. Care is still €49 a month.",
+          "The first 3 clubs on the €395 club website pay no set-up fee, in return for being a case study. The golf club website isn't part of this offer. We'll agree exactly what that involves in your written quote, before any work starts. Care is still €49 a month.",
       },
       {
         question: "Can a sponsor pay for the website?",
         answer:
-          "Yes, if your club asks one. We'll add a “Website supported by…” credit for your sponsor on the site.",
+          "Yes. If a sponsor covers it, we'll add a “Website supported by…” credit.",
       },
     ],
   },
@@ -170,10 +170,10 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
     path: "/services/ai",
     metaTitle: "AI Set-up for Your Team: ChatGPT, Claude or Copilot | RL Labs",
     metaDescription:
-      "We set up ChatGPT Team, Claude Team or Microsoft Copilot for your team, write your AI use policy and run a 90-minute live training session online. €1,950, done remotely.",
+      "We set up ChatGPT Business, Claude Team or Microsoft Copilot for your team, write your AI use policy and run a 90-minute live training session online. €1,950, done remotely.",
     heading: ["AI set-up for your team,", "done remotely."],
     intro:
-      "We set up AI tools for teams all over Ireland. We choose and set up ChatGPT Team or Claude Team (or Microsoft Copilot, if you already have Microsoft 365), connect it to your files and email where that makes sense, write your AI use policy, and train your team in one live 90-minute session online, in the evening.",
+      "We set up AI tools for teams all over Ireland. We choose and set up ChatGPT Business or Claude Team (or Microsoft Copilot, if you already have Microsoft 365), connect it to your files and email where that makes sense, write your AI use policy, and train your team in one live 90-minute session online, in the evening.",
     serviceName: "AI set-up and training for teams",
     serviceType: "AI consulting and training",
     pricesHeading: "AI set-up price",
@@ -181,10 +181,11 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
       {
         heading: "What you get",
         paragraphs: [
-          "One fixed price covers the whole job, and it's all done remotely:",
+          "One set price covers the whole job, and it's all done remotely:",
+          "Your ChatGPT, Claude or Copilot subscriptions are paid to the provider.",
         ],
         bullets: [
-          "ChatGPT Team or Claude Team set up properly for your team, or Microsoft Copilot if you already have Microsoft 365",
+          "ChatGPT Business or Claude Team set up properly for your team, or Microsoft Copilot if you already have Microsoft 365",
           "Connected to your files and email where sensible",
           "Your AI use policy, written with you",
           "One 90-minute live training session online, in the evening, so it doesn't eat into the working day",
@@ -205,12 +206,12 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
       {
         question: "How much does AI set-up cost?",
         answer:
-          "AI set-up for your team is €1,950. The first 3 clients pay €950, in return for a written testimonial. It's done remotely, and it includes the set-up, your AI use policy and one 90-minute live training session online in the evening. We're not registered for VAT, so no VAT is added.",
+          "AI set-up for your team is €1,950. The first 3 clients pay €950, in return for a written testimonial. It's done remotely, and it includes the set-up, your AI use policy and one 90-minute live training session online in the evening. Your ChatGPT, Claude or Copilot subscriptions are paid to the provider. We're not registered for VAT, so no VAT is added.",
       },
       {
         question: "Which AI tool should my team use?",
         answer:
-          "We set up ChatGPT Team or Claude Team, or Microsoft Copilot if you already have Microsoft 365. We'll tell you in the free chat which fits how your team works. The right business plan matters more than the brand, because it decides how your data is handled.",
+          "We set up ChatGPT Business or Claude Team, or Microsoft Copilot if you already have Microsoft 365. We'll tell you in the free chat which fits how your team works. The right business plan matters more than the brand, because it decides how your data is handled.",
       },
       {
         question: "Can you connect AI to our files and email?",
@@ -220,7 +221,7 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
       {
         question: "Is it safe to put business information into ChatGPT?",
         answer:
-          "It depends on the plan and the settings. Business plans such as ChatGPT Team and Enterprise, Microsoft 365 Copilot with a work account and Claude's Team and Enterprise plans don't use your data to train their models by default. Free and personal accounts may, unless you turn that off. Whatever the plan, don't paste in customer personal data, passwords or confidential figures unless your AI use policy allows it.",
+          "It depends on the plan and the settings. Business plans such as ChatGPT Business and Enterprise, Microsoft 365 Copilot with a work account and Claude's Team and Enterprise plans don't use your data to train their models by default. Free and personal accounts may, unless you turn that off. Whatever the plan, don't paste in customer personal data, passwords or confidential figures unless your AI use policy allows it.",
       },
       {
         question: "What does the EU AI Act mean for a small business?",

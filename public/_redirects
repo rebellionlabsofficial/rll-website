@@ -7,3 +7,7 @@
 # The apps service was removed; old links and search results go to the services page.
 /services/apps /services 301
 /services/apps/ /services 301
+
+# Club websites have their own page at /clubs, not under /services.
+/services/clubs /clubs 301
+/services/clubs/ /clubs 301

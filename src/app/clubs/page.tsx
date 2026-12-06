@@ -6,7 +6,7 @@ import JsonLd from "@/components/JsonLd";
 import ProcessSteps from "@/components/ProcessSteps";
 import SectionHeading from "@/components/SectionHeading";
 import ServicePackages from "@/components/ServicePackages";
-import { CARE, SERVICES, VAT_NOTE } from "@/lib/constants";
+import { CARE, PRICE_NOTE, SERVICES, VAT_NOTE } from "@/lib/constants";
 import { pageMetadata } from "@/lib/metadata";
 import { servicePage } from "@/lib/service-pages";
 import { breadcrumbs, faqPage, serviceNode } from "@/lib/structured-data";
@@ -22,9 +22,9 @@ export const metadata = pageMetadata({
 });
 
 const POINTS = [
-  "The first 3 clubs pay no set-up fee",
+  "The first 3 clubs on the €395 club website pay no set-up fee",
   "Works with the systems your club already uses",
-  "€49 a month, so it never goes stale",
+  "€49 a month, so it doesn't go stale when volunteers move on",
 ];
 
 const SYSTEMS = [
@@ -39,7 +39,7 @@ const PROBLEMS = [
   {
     title: "Domains lapse",
     description:
-      "Nobody remembers to renew it, and then someone else can buy it. Some Cork club domains now show gambling sites.",
+      "Nobody remembers to renew it, and then someone else can buy it.",
   },
   {
     title: "The volunteer moves on",
@@ -72,9 +72,9 @@ const FEATURES = [
   },
   {
     icon: "messages",
-    title: "News the committee can post",
+    title: "We post your news",
     description:
-      "Committee members can post news themselves, without needing to be technical.",
+      "Send us your news, results and photos and we post them for you, as part of your 30 minutes of changes a month.",
   },
   {
     icon: "smartphone",
@@ -201,8 +201,8 @@ export default function ClubsPage() {
             </h3>
             <p className="mt-4 text-lg leading-relaxed text-white/70">
               Hosting, domain renewal, security updates, backups and up to 30
-              minutes of changes a month. A named local person looks after it,
-              so it doesn&apos;t depend on one volunteer. Clubs can pay yearly:
+              minutes of changes a month. Levent, our founder, looks after it
+              personally, so it doesn&apos;t depend on one volunteer. Clubs can pay yearly:
               €{CARE.yearlyPrice}.
             </p>
           </div>
@@ -277,17 +277,12 @@ export default function ClubsPage() {
                 {page.pricesHeading}
               </h2>
               <p className="mt-4 leading-relaxed text-ink-soft">
-                Fixed quote in writing before any work starts. {VAT_NOTE}
-              </p>
-              <h3 className="eyebrow mt-8 text-ink-muted">Founding clubs</h3>
-              <p className="mt-3 leading-relaxed text-ink-soft">
-                The first 3 clubs pay no set-up fee, in return for being a case
-                study. Care is still €{CARE.price} a month.
+                {PRICE_NOTE} {VAT_NOTE}
               </p>
               <h3 className="eyebrow mt-8 text-ink-muted">Golf clubs</h3>
               <p className="mt-3 leading-relaxed text-ink-soft">
-                More pages, course and visitor pages, and a link to your
-                tee-booking system.
+                Course, visitor and green-fee pages, plus your tee-booking
+                link.
               </p>
             </div>
             <div className="lg:col-span-6 lg:col-start-7">
@@ -313,7 +308,7 @@ export default function ClubsPage() {
           <div className="reveal lg:col-span-4">
             <SectionHeading
               eyebrow="Questions"
-              title="Questions from committees"
+              title="Questions about club websites"
             />
           </div>
           <div className="reveal reveal-1 divide-y divide-line border-y border-line lg:col-span-8">
@@ -333,7 +328,7 @@ export default function ClubsPage() {
 
       <CtaBand
         title="Talk to us before your next committee meeting."
-        lead="The first chat is free, and you'll get a straight answer on whether we can help. Based in Cork, working with clubs all over Ireland."
+        lead="The first chat is free, and you'll get a straight answer on whether we can help. We work with clubs all over Ireland."
         logo
       >
         <ButtonLink href="/contact" variant="light" size="lg">

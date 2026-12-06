@@ -22,7 +22,7 @@ import { breadcrumbs, faqPage, serviceNode } from "@/lib/structured-data";
 export const metadata = pageMetadata({
   title: "Prices: Business and Club Websites, and AI Set-up",
   description:
-    "Business websites €995, club websites €395 (golf clubs €1,250) and AI set-up for your team €1,950. Care at €49 a month is included with every website.",
+    "Business websites €995, club websites €395 (golf clubs €1,250) and AI set-up for your team €1,950. Care at €49 a month comes with every website.",
   path: "/services",
 });
 
@@ -40,9 +40,11 @@ function proofLine(id: string): string {
   );
   const live = projects.filter((p) => p.url).map((p) => p.name);
   const soon = projects.filter((p) => !p.url).map((p) => p.name);
+  // Names such as "PADLR." already end with a full stop.
+  const end = (text: string) => (text.endsWith(".") ? text : `${text}.`);
   return [
-    live.length ? `Examples: ${live.join(", ")}.` : "",
-    soon.length ? `Launching soon: ${soon.join(" and ")}.` : "",
+    live.length ? `Examples: ${end(live.join(", "))}` : "",
+    soon.length ? `Launching soon: ${end(soon.join(" and "))}` : "",
   ]
     .filter(Boolean)
     .join(" ");
@@ -55,14 +57,14 @@ const QUESTIONS = [
       "Yes. They're set prices, not “from” prices. If your project is unusual, we write you a quote after our first chat, and that's the price you pay unless you ask for more.",
   },
   {
-    question: "Is care really included?",
+    question: "Is care really part of every website?",
     answer:
       "Yes. Care is €49 a month and comes with every website: hosting, domain renewal, security updates, backups and up to 30 minutes of changes a month. Clubs can pay it yearly for €588.",
   },
   {
     question: "Do I own my website?",
     answer:
-      "Yes. The domain, the content and the site are yours. If you ever want to move on, we'll hand everything over.",
+      "Yes. The domain, the content and the site are yours. Care runs month to month, with no minimum term. If you leave, we hand everything over: your domain and content are always in your name.",
   },
   {
     question: "Can I get a grant towards this?",
@@ -191,7 +193,7 @@ export default function ServicesPage() {
               eyebrow="Care"
               title={
                 <>
-                  Included with every{" "}
+                  Comes with every{" "}
                   <span className="accent text-lion">website.</span>
                 </>
               }

@@ -5,8 +5,7 @@ import { SITE } from "@/lib/constants";
 
 const POINTS = [
   "Free first chat, no obligation",
-  "Fixed quote in writing before any work starts",
-  "Based in Cork, working with businesses and clubs all over Ireland",
+  "Set prices, written down before any work starts",
 ];
 
 export default function Hero() {

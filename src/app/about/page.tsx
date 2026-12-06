@@ -14,7 +14,7 @@ export const metadata = pageMetadata({
   title: "About Rebel Lion Labs | Cork Web Design and AI Studio",
   absolute: true,
   description:
-    "Rebel Lion Labs is a Cork studio founded by Levent Arslan, an IT manager with a background in tech and cybersecurity. We build websites for businesses and clubs, and set up AI for teams.",
+    "Rebel Lion Labs is a Cork studio founded by Levent Arslan, an IT manager with a cybersecurity background. We build websites and set up AI for teams.",
   path: "/about",
 });
 

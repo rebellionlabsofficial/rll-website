@@ -15,7 +15,7 @@ export const SITE = {
   short: "RL Labs",
   tagline: "Websites for businesses and clubs, and practical AI.",
   // Home page <title>. Other pages use "<page title> | Rebel Lion Labs".
-  title: "Web Design for Businesses and Clubs, and AI Set-up | Rebel Lion Labs",
+  title: "Cork Web Design for Businesses and Clubs | Rebel Lion Labs",
   description:
     "Rebel Lion Labs is a studio in Cork building websites for businesses and clubs all over Ireland, and setting up ChatGPT, Claude or Copilot for teams. Free first chat.",
   url: "https://rebellionlabs.app",
@@ -48,7 +48,7 @@ export const CARE = {
   price: 49,
   yearlyPrice: 588,
   summary:
-    "Included with every website: hosting, domain renewal, security updates, backups and up to 30 minutes of changes a month.",
+    "Comes with every website at €49 a month: hosting, domain renewal, security updates, backups and up to 30 minutes of changes a month.",
   includes: [
     "Hosting",
     "Domain renewal",
@@ -71,7 +71,7 @@ export const SERVICES = [
       "Enquiry form that sends messages straight to your inbox",
       "Google Search basics and your Google Business Profile set up",
       "Privacy notice, security settings and accessibility checks done properly",
-      "Care included, so the site stays online, secure and up to date",
+      "Care at €49 a month comes with every website, so the site stays online, secure and up to date",
     ],
     packages: [
       {
@@ -91,7 +91,7 @@ export const SERVICES = [
     price: 995,
     priceLine: "€995 set-up, then €49 a month for care",
     extra:
-      "Care is included with every website, not an optional extra. Anything unusual gets a written quote.",
+      "Care at €49 a month comes with every website, not as an optional extra. Anything unusual gets a written quote.",
   },
   {
     id: "clubs",
@@ -102,9 +102,9 @@ export const SERVICES = [
       "A website for your GAA, rugby, soccer or other club that works with the tools you already use, and that someone keeps looking after.",
     includes: [
       "Links to the systems your club already uses, such as Foireann, Clubforce, ClubZap and Sportlomo",
-      "A sponsors page, fixtures and results links, and news that committee members can post",
+      "A sponsors page, fixtures and results links, and we post your news for you",
       "Built for phones first, because that's how members read it",
-      "Care included, so the domain, security and backups are looked after",
+      "Care at €49 a month comes with every website, so the domain, security and backups are looked after",
     ],
     packages: [
       {
@@ -114,14 +114,14 @@ export const SERVICES = [
         description:
           "For GAA, rugby, soccer and similar clubs.",
         founding:
-          "The first 3 clubs pay no set-up fee, in return for being a case study.",
+          "The first 3 clubs on the €395 club website pay no set-up fee, in return for being a case study.",
       },
       {
         name: "Golf club website",
         price: 1250,
         unit: "set-up",
         description:
-          "More pages, course and visitor pages, and a link to your tee-booking system.",
+          "Course, visitor and green-fee pages, plus your tee-booking link.",
       },
       {
         name: "Care",
@@ -131,9 +131,9 @@ export const SERVICES = [
       },
     ],
     price: 395,
-    priceLine: "€395 set-up (first 3 clubs free), golf clubs €1,250",
+    priceLine: "€395 set-up (no set-up fee for the first 3 clubs), golf clubs €1,250",
     extra:
-      "Care is included with every website. Anything unusual gets a written quote.",
+      "Care at €49 a month comes with every website. Anything unusual gets a written quote.",
   },
   {
     id: "ai",
@@ -141,9 +141,9 @@ export const SERVICES = [
     title: "AI set-up for your team",
     ask: "Ask about AI",
     summary:
-      "We set up ChatGPT Team or Claude Team (or Microsoft Copilot, if you already have Microsoft 365) for your team, write your AI use policy and train everyone. Done remotely.",
+      "We set up ChatGPT Business or Claude Team (or Microsoft Copilot, if you already have Microsoft 365) for your team, write your AI use policy and train everyone. Done remotely.",
     includes: [
-      "ChatGPT Team or Claude Team set up properly, or Microsoft Copilot if you already have Microsoft 365",
+      "ChatGPT Business or Claude Team set up properly, or Microsoft Copilot if you already have Microsoft 365",
       "Connected to your files and email where that makes sense",
       "Your AI use policy, written with you",
       "One 90-minute live training session online, in the evening",
@@ -161,7 +161,8 @@ export const SERVICES = [
     ],
     price: 1950,
     priceLine: "€1,950 set-up (first 3 clients €950)",
-    extra: "Anything unusual gets a written quote.",
+    extra:
+      "Your ChatGPT, Claude or Copilot subscriptions are paid to the provider. Anything unusual gets a written quote.",
   },
 ] as const;
 
@@ -170,7 +171,7 @@ export const VAT_NOTE =
   "We're not registered for VAT, so no VAT is added to these prices.";
 
 export const PRICE_NOTE =
-  "These are our set prices. If your project is unusual, you get a written quote after our first chat, before any work starts.";
+  "Our prices are set. If your project is unusual, you get a written quote after our first chat, before any work starts.";
 
 export const PROCESS = [
   {
@@ -179,9 +180,9 @@ export const PROCESS = [
       "A 20-minute call or a coffee in Cork. You tell us what you need, and we tell you honestly whether we can help.",
   },
   {
-    title: "Fixed quote",
+    title: "Written plan",
     description:
-      "A written plan with the price and timeline, so there are no surprises.",
+      "The plan, the price and the timeline are written down before any work starts, so there are no surprises.",
   },
   {
     title: "Build",
@@ -191,7 +192,7 @@ export const PROCESS = [
   {
     title: "Launch and handover",
     description:
-      "Your site, domain and content stay in your name, and we show you how it all works.",
+      "We show you how it all works. Care runs month to month, with no minimum term. If you leave, we hand everything over: your domain and content are always in your name.",
   },
 ] as const;
 
