@@ -1,16 +1,16 @@
 # Rebel Lion Labs
 
-> Rebel Lion Labs (RL Labs) is a small studio in Cork, Ireland, founded by Levent Arslan, an IT manager with a background in tech and cybersecurity. We build websites for small businesses (from €595), set up and connect AI tools such as Microsoft 365 Copilot, Gemini, ChatGPT, Claude and Claude Code and train teams to use them (from €750), and build native iPhone apps (first version from €7,950). We work in person around Cork and online across Ireland. Every project gets a fixed written quote before work starts.
+> Rebel Lion Labs (RL Labs) is a small studio based in Cork, Ireland, founded by Levent Arslan, an IT manager with a background in tech and cybersecurity. We work with businesses and clubs all over Ireland. We build business websites (€995 set-up, up to six pages), club websites (€395 set-up, golf clubs €1,250, the first 3 clubs pay no set-up fee) and set up AI for teams (€1,950 set-up, done remotely). Care is included with every website at €49 a month: hosting, domain renewal, security updates, backups and up to 30 minutes of changes a month. We are not registered for VAT, so no VAT is added. Anything unusual gets a written quote.
 
 ## Services
-- [Web design for small businesses in Cork](https://rebellionlabs.app/services/websites): packages, prices, redesigns, timelines, ownership
-- [AI set-up and training](https://rebellionlabs.app/services/ai): Microsoft 365 Copilot and Gemini set-up, ChatGPT and Claude workspaces, automations and AI agents, Claude Code with plugins, skills and MCP, team training and AI use policies
-- [iPhone app development](https://rebellionlabs.app/services/apps): discovery sprint, first version, App Store submission, care
+- [Web design for small businesses](https://rebellionlabs.app/services/websites): business websites of up to six pages, care, redesigns, ownership
+- [Club websites](https://rebellionlabs.app/clubs): websites for GAA, rugby, soccer and golf clubs that work with Foireann, Clubforce, ClubZap, Sportlomo and tee booking, looked after for €49 a month
+- [AI set-up for your team](https://rebellionlabs.app/services/ai): ChatGPT Team, Claude Team or Microsoft Copilot set up remotely, connected to files and email where sensible, with an AI use policy and one 90-minute live online training session
 - [All services and prices](https://rebellionlabs.app/services)
 
 ## Work
 - [PADLR. case study](https://rebellionlabs.app/work/padlr): our own padel app for iPhone and its website, playpadlr.app
-- [All projects](https://rebellionlabs.app/work): websites for local businesses and AI set-ups for Your Best Life and All About Cork
+- [All projects](https://rebellionlabs.app/work): PADLR., a website for a local business, and AI set-ups for Your Best Life and All About Cork
 
 ## About
 - [About Rebel Lion Labs](https://rebellionlabs.app/about)

@@ -6,7 +6,7 @@ import { SITE } from "@/lib/constants";
 const POINTS = [
   "Free first chat, no obligation",
   "Fixed quote in writing before any work starts",
-  "Based in Cork, working across Ireland",
+  "Based in Cork, working with businesses and clubs all over Ireland",
 ];
 
 export default function Hero() {
@@ -32,14 +32,15 @@ export default function Hero() {
           </p>
 
           <h1 className="rise rise-d1 display mt-8 text-[clamp(3rem,6.4vw,5.25rem)]">
-            Websites, apps and AI training for{" "}
-            <span className="accent text-lion">Cork businesses.</span>
+            Websites and AI set-up for{" "}
+            <span className="accent text-lion">businesses and clubs.</span>
           </h1>
 
           <p className="rise rise-d2 mt-8 max-w-xl text-lg leading-relaxed text-ink-soft sm:text-xl">
-            {SITE.name} is a studio in Cork. We build websites and apps for
-            small businesses, and we set up AI tools like Copilot, ChatGPT,
-            Claude and Gemini and train your team to use them well.
+            {SITE.name} is a studio based in Cork, working with businesses and
+            clubs all over Ireland. We build websites and look after them for
+            €49 a month. We also set up ChatGPT, Claude or Copilot for your
+            team and train them to use it well.
           </p>
 
           <ul className="rise rise-d2 mt-8 space-y-3">
@@ -62,6 +63,9 @@ export default function Hero() {
             </ButtonLink>
             <ButtonLink href="/services" variant="secondary" size="lg">
               Services and prices
+            </ButtonLink>
+            <ButtonLink href="/clubs" variant="secondary" size="lg">
+              Club websites
             </ButtonLink>
           </div>
         </div>

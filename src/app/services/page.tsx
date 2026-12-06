@@ -7,27 +7,34 @@ import JsonLd from "@/components/JsonLd";
 import ProcessSteps from "@/components/ProcessSteps";
 import SectionHeading from "@/components/SectionHeading";
 import ServicePackages from "@/components/ServicePackages";
-import { PRICE_NOTE, PROJECTS, SERVICES, VAT_NOTE } from "@/lib/constants";
+import {
+  CARE,
+  PRICE_NOTE,
+  PROJECTS,
+  SERVICES,
+  VAT_NOTE,
+} from "@/lib/constants";
+import { euro } from "@/lib/format";
 import { pageMetadata } from "@/lib/metadata";
-import { SERVICE_PAGES } from "@/lib/service-pages";
+import { SERVICE_PAGES, servicePage } from "@/lib/service-pages";
 import { breadcrumbs, faqPage, serviceNode } from "@/lib/structured-data";
 
 export const metadata = pageMetadata({
-  title: "Prices: Web Design, Apps and AI Training",
+  title: "Prices: Business and Club Websites, and AI Set-up",
   description:
-    "Websites from €595, AI set-up and training from €750 and iPhone apps from €7,950. A Cork studio with a fixed written quote before work starts.",
+    "Business websites €995, club websites €395 (golf clubs €1,250) and AI set-up for your team €1,950. Care at €49 a month is included with every website.",
   path: "/services",
 });
 
 // Example work for each service, split into live projects and ones still to launch.
 const MORE_LABEL: Record<string, string> = {
   websites: "More about web design",
+  clubs: "More about club websites",
   ai: "More about AI set-up",
-  apps: "More about app development",
 };
 
 function proofLine(id: string): string {
-  const slugs = SERVICE_PAGES.find((page) => page.id === id)?.proof.slugs ?? [];
+  const slugs = SERVICE_PAGES.find((page) => page.id === id)?.proof?.slugs ?? [];
   const projects = slugs.flatMap((slug) =>
     PROJECTS.filter((p) => p.slug === slug),
   );
@@ -43,9 +50,14 @@ function proofLine(id: string): string {
 
 const QUESTIONS = [
   {
-    question: "Why are the prices “from”?",
+    question: "Are these the final prices?",
     answer:
-      "Because every business needs something slightly different. After our first chat you get a fixed price in writing, and that's the price you pay unless you ask for more.",
+      "Yes. They're set prices, not “from” prices. If your project is unusual, we write you a quote after our first chat, and that's the price you pay unless you ask for more.",
+  },
+  {
+    question: "Is care really included?",
+    answer:
+      "Yes. Care is €49 a month and comes with every website: hosting, domain renewal, security updates, backups and up to 30 minutes of changes a month. Clubs can pay it yearly for €588.",
   },
   {
     question: "Do I own my website?",
@@ -55,12 +67,12 @@ const QUESTIONS = [
   {
     question: "Can I get a grant towards this?",
     answer:
-      "Possibly, for AI tools, but not for a custom website or app. The Trading Online Voucher closed in December 2024. Its replacement is the Grow Digital Voucher from your Local Enterprise Office. It pays 50% of eligible costs, from €500 up to €5,000, towards new off-the-shelf software plus set-up and training. To apply, your business needs 1 to 50 employees, at least six months of trading, tax clearance and a completed LEO Digital for Business project in the last two years. Approval has to come before you buy anything, so talk to your LEO first.",
+      "Possibly, for AI tools, but not for a custom website. The Trading Online Voucher closed in December 2024. Its replacement is the Grow Digital Voucher from your Local Enterprise Office. It pays 50% of eligible costs, from €500 up to €5,000, towards new off-the-shelf software plus set-up and training. To apply, your business needs 1 to 50 employees, at least six months of trading, tax clearance and a completed LEO Digital for Business project in the last two years. Approval has to come before you buy anything, so talk to your LEO first.",
   },
   {
     question: "Do you work outside Cork?",
     answer:
-      "Yes. We're happy to meet in person around Cork, and everything else works well over video calls.",
+      "Yes. We're based in Cork and work with businesses and clubs all over Ireland. We're happy to meet in person around Cork, and everything else works well over video calls. AI set-up is done remotely.",
   },
 ];
 
@@ -143,21 +155,23 @@ export default function ServicesPage() {
                 </ul>
               </div>
               <div className="lg:col-span-6 lg:col-start-7">
-                <h3 className="eyebrow text-ink-muted">Packages</h3>
+                <h3 className="eyebrow text-ink-muted">Prices</h3>
                 <div className="mt-5">
                   <ServicePackages id={service.id} />
                 </div>
-                <p className="mt-8 border-t border-line pt-6 text-sm text-ink-muted">
-                  {proofLine(service.id)}{" "}
-                  <Link
-                    href="/work"
-                    className="font-medium text-lion underline-offset-4 hover:underline"
-                  >
-                    See the work
-                  </Link>
-                </p>
+                {proofLine(service.id) && (
+                  <p className="mt-8 border-t border-line pt-6 text-sm text-ink-muted">
+                    {proofLine(service.id)}{" "}
+                    <Link
+                      href="/work"
+                      className="font-medium text-lion underline-offset-4 hover:underline"
+                    >
+                      See the work
+                    </Link>
+                  </p>
+                )}
                 <div className="mt-8 flex flex-wrap gap-3">
-                  <ButtonLink href={`/services/${service.id}`}>
+                  <ButtonLink href={servicePage(service.id)?.path ?? "/services"}>
                     {MORE_LABEL[service.id]}
                   </ButtonLink>
                   <ButtonLink href="/contact" variant="secondary">
@@ -167,6 +181,42 @@ export default function ServicesPage() {
               </div>
             </article>
           ))}
+        </div>
+      </section>
+
+      <section id="care" className="border-t border-line py-24 sm:py-32">
+        <div className="container-page grid gap-10 lg:grid-cols-12 lg:gap-10">
+          <div className="reveal lg:col-span-5">
+            <SectionHeading
+              eyebrow="Care"
+              title={
+                <>
+                  Included with every{" "}
+                  <span className="accent text-lion">website.</span>
+                </>
+              }
+              lead={`${euro(CARE.price)} a month, and it isn't optional. A website that isn't looked after goes stale, so we look after yours.`}
+            />
+          </div>
+          <div className="reveal reveal-1 lg:col-span-7">
+            <ul className="grid gap-3 sm:grid-cols-2">
+              {CARE.includes.map((item) => (
+                <li
+                  key={item}
+                  className="flex items-start gap-3 rounded-2xl border border-line bg-white p-5 leading-relaxed text-ink-soft"
+                >
+                  <Icon
+                    name="check"
+                    className="mt-1 h-4 w-4 shrink-0 text-lion"
+                  />
+                  {item}
+                </li>
+              ))}
+            </ul>
+            <p className="mt-4 text-sm leading-relaxed text-ink-muted">
+              Clubs can pay yearly: {euro(CARE.yearlyPrice)}.
+            </p>
+          </div>
         </div>
       </section>
 
@@ -218,7 +268,7 @@ export default function ServicesPage() {
 
       <CtaBand
         title="Not sure what you need?"
-        lead="That's what the free chat is for. Tell us what's slowing your business down, and we'll work out together whether a website, an app or AI is the right fix."
+        lead="That's what the free chat is for. Tell us what you need, and we'll tell you honestly whether a website or AI is the right fix."
       >
         <ButtonLink href="/contact" variant="light" size="lg">
           Book a free chat

@@ -285,14 +285,14 @@ export default async function PadlrPage() {
       </section>
 
       <CtaBand
-        title="Want an app like this?"
-        lead="We can take your idea from a sketch to the App Store. Start with a free chat about what you have in mind."
+        title="Need a website built this carefully?"
+        lead="PADLR. is our own product, and building and shipping it taught us how to do things properly. We bring the same care to websites for businesses and clubs. Start with a free chat."
       >
         <ButtonLink href="/contact" variant="light" size="lg">
           Book a free chat
         </ButtonLink>
-        <ButtonLink href="/services/apps" variant="ghost-dark" size="lg">
-          App pricing
+        <ButtonLink href="/services" variant="ghost-dark" size="lg">
+          Services and prices
         </ButtonLink>
       </CtaBand>
     </>

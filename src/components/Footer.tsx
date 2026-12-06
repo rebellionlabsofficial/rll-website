@@ -16,7 +16,6 @@ const PADLR_LINKS = [
 const SERVICE_LINKS = [
   { label: "Web design", href: "/services/websites" },
   { label: "AI set-up", href: "/services/ai" },
-  { label: "App development", href: "/services/apps" },
 ];
 
 const linkClass = "text-sm text-white/65 transition-colors hover:text-white";
@@ -42,8 +41,8 @@ export default function Footer() {
             />
           </Link>
           <p className="mt-6 max-w-sm leading-relaxed text-white/65">
-            {SITE.tagline} Websites and apps for small businesses, and practical
-            help with AI.
+            {SITE.tagline} Based in Cork, working with businesses and clubs
+            all over Ireland.
           </p>
           <ul className="mt-8 space-y-3 text-sm">
             <li>

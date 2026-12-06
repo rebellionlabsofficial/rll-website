@@ -13,11 +13,11 @@ export const PADLR_CTA = { href: APP_STORE_URL, label: "Download PADLR.", short:
 export const SITE = {
   name: "Rebel Lion Labs",
   short: "RL Labs",
-  tagline: "Websites, apps and practical AI, built in Cork.",
+  tagline: "Websites for businesses and clubs, and practical AI.",
   // Home page <title>. Other pages use "<page title> | Rebel Lion Labs".
-  title: "Web Design, Apps and AI Training in Cork | Rebel Lion Labs",
+  title: "Web Design for Businesses and Clubs, and AI Set-up | Rebel Lion Labs",
   description:
-    "Rebel Lion Labs is a Cork studio building websites from €595 and iPhone apps, and setting up AI tools like Copilot and ChatGPT for teams. Free first chat.",
+    "Rebel Lion Labs is a studio in Cork building websites for businesses and clubs all over Ireland, and setting up ChatGPT, Claude or Copilot for teams. Free first chat.",
   url: "https://rebellionlabs.app",
   // Forwarded to our Gmail inbox by Cloudflare Email Routing.
   email: "levent@rebellionlabs.app",
@@ -35,132 +35,133 @@ export const FOUNDER = {
 export const NAV_LINKS = [
   { label: "Home", href: "/" },
   { label: "Services", href: "/services" },
+  { label: "Clubs", href: "/clubs" },
   { label: "Work", href: "/work" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
 ] as const;
 
-// Starting prices, set from published Cork and Irish competitor prices in
-// late 2026 (see the pricing research report). "price" is the headline
-// "from" price shown on service cards.
+// Prices are fixed set-up fees, approved for the 2027 offer. Every website
+// includes care at €49 a month. "price" is the lowest set-up price in each
+// service, used for the structured data; "priceLine" is what the cards show.
+export const CARE = {
+  price: 49,
+  yearlyPrice: 588,
+  summary:
+    "Included with every website: hosting, domain renewal, security updates, backups and up to 30 minutes of changes a month.",
+  includes: [
+    "Hosting",
+    "Domain renewal",
+    "Security updates",
+    "Backups",
+    "Up to 30 minutes of changes a month",
+  ],
+} as const;
+
 export const SERVICES = [
   {
     id: "websites",
     icon: "globe",
-    title: "Websites",
+    title: "Business websites",
     ask: "Ask about a website",
     summary:
-      "A fast, good-looking website that tells people what you do and makes it easy to get in touch.",
+      "A fast, good-looking website for your local business that tells people what you do and makes it easy to get in touch. For trades, accountants, engineers, restaurants and any other small business.",
     includes: [
-      "Designed for phones first, with your logo, colours and photos",
+      "Up to six pages, designed for phones first, with your logo, colours and photos",
       "Enquiry form that sends messages straight to your inbox",
       "Google Search basics and your Google Business Profile set up",
       "Privacy notice, security settings and accessibility checks done properly",
+      "Care included, so the site stays online, secure and up to date",
     ],
     packages: [
       {
-        name: "One-page site",
-        price: 595,
+        name: "Business website",
+        price: 995,
+        unit: "set-up",
         description:
-          "Everything on one page: who you are, what you do and how to reach you.",
+          "Up to six pages, for local businesses of any kind.",
       },
       {
-        name: "Business site",
-        price: 1195,
-        description:
-          "Up to five pages, help with your wording, and 30 days of free changes after launch.",
-      },
-      {
-        name: "Online shop",
-        price: 2250,
-        description:
-          "Sell online with card payments and shipping set up, plus training so you can run it yourself.",
+        name: "Care",
+        price: CARE.price,
+        unit: "a month",
+        description: CARE.summary,
       },
     ],
-    price: 595,
+    price: 995,
+    priceLine: "€995 set-up, then €49 a month for care",
     extra:
-      "Care plans from €39 a month cover hosting, backups and security updates, or €79 a month with 30 minutes of changes included. Extra pages €95.",
+      "Care is included with every website, not an optional extra. Anything unusual gets a written quote.",
+  },
+  {
+    id: "clubs",
+    icon: "trophy",
+    title: "Club websites",
+    ask: "Ask about a club website",
+    summary:
+      "A website for your GAA, rugby, soccer or other club that works with the tools you already use, and that someone keeps looking after.",
+    includes: [
+      "Links to the systems your club already uses, such as Foireann, Clubforce, ClubZap and Sportlomo",
+      "A sponsors page, fixtures and results links, and news that committee members can post",
+      "Built for phones first, because that's how members read it",
+      "Care included, so the domain, security and backups are looked after",
+    ],
+    packages: [
+      {
+        name: "Club website",
+        price: 395,
+        unit: "set-up",
+        description:
+          "For GAA, rugby, soccer and similar clubs.",
+        founding:
+          "The first 3 clubs pay no set-up fee, in return for being a case study.",
+      },
+      {
+        name: "Golf club website",
+        price: 1250,
+        unit: "set-up",
+        description:
+          "More pages, course and visitor pages, and a link to your tee-booking system.",
+      },
+      {
+        name: "Care",
+        price: CARE.price,
+        unit: "a month",
+        description: `${CARE.summary} Clubs can pay yearly: €${CARE.yearlyPrice}.`,
+      },
+    ],
+    price: 395,
+    priceLine: "€395 set-up (first 3 clubs free), golf clubs €1,250",
+    extra:
+      "Care is included with every website. Anything unusual gets a written quote.",
   },
   {
     id: "ai",
     icon: "sparkles",
-    title: "AI set-up and training",
+    title: "AI set-up for your team",
     ask: "Ask about AI",
     summary:
-      "We set up Microsoft Copilot, Gemini, ChatGPT, Claude and Claude Code for your business, connect them to the software you already use, and train your team to get real work out of them.",
+      "We set up ChatGPT Team or Claude Team (or Microsoft Copilot, if you already have Microsoft 365) for your team, write your AI use policy and train everyone. Done remotely.",
     includes: [
-      "The right AI tools and plans for how you work, set up and configured properly",
-      "Connected to your email, files and business apps, with custom assistants that know your business",
-      "Hands-on training for your team, built around their own tasks",
-      "Clear rules on data: an AI use policy with every set-up, and a record of who was trained",
+      "ChatGPT Team or Claude Team set up properly, or Microsoft Copilot if you already have Microsoft 365",
+      "Connected to your files and email where that makes sense",
+      "Your AI use policy, written with you",
+      "One 90-minute live training session online, in the evening",
     ],
     packages: [
       {
-        name: "AI kick-start",
-        price: 750,
+        name: "AI set-up for your team",
+        price: 1950,
+        unit: "set-up",
         description:
-          "A two-hour training session for up to 12 people, in Cork or online, on the AI tools you already have.",
-      },
-      {
-        name: "AI workspace set-up",
-        price: 1450,
-        description:
-          "Microsoft 365 Copilot, Gemini, ChatGPT Business or Claude Team set up and connected to your files and email, with custom assistants, an AI use policy and a half-day of team training.",
-      },
-      {
-        name: "Automations and AI agents",
-        price: 995,
-        description:
-          "AI connected to the apps you run your business on, so routine jobs happen on their own. Priced per workflow, with training for whoever looks after it.",
-      },
-      {
-        name: "Claude Code for technical teams",
-        price: 1200,
-        description:
-          "Claude Code installed and configured with plugins, skills, MCP connectors and GitHub, plus hands-on training for your developers.",
+          "Done remotely. We set up the tool, connect it to your files and email where sensible, write your AI use policy and run one 90-minute live training session online in the evening.",
+        founding:
+          "The first 3 clients pay €950, in return for a written testimonial.",
       },
     ],
-    price: 750,
-    extra:
-      "Ongoing AI support from €250 a month, for new tools, new assistants and questions as they come up.",
-  },
-  {
-    id: "apps",
-    icon: "smartphone",
-    title: "Apps",
-    ask: "Ask about an app",
-    summary:
-      "iPhone apps built properly, from first idea to the App Store, the same way we built PADLR.",
-    includes: [
-      "A discovery stage that turns your idea into screens, a plan and a fixed price",
-      "Native iPhone app design, build and testing",
-      "App Store submission and review handled for you",
-      "30 days of bug fixes after launch, then optional care",
-    ],
-    packages: [
-      {
-        name: "Discovery sprint",
-        price: 950,
-        description:
-          "Two days to produce screen designs, a written spec and a fixed quote. Credited in full if you go ahead with the build.",
-      },
-      {
-        name: "First version (MVP)",
-        price: 7950,
-        description:
-          "A focused iPhone app with the core features your users need, ready for the App Store. Paid in stages.",
-      },
-      {
-        name: "App care",
-        price: 149,
-        unit: "a month",
-        description:
-          "Updates for new iOS versions, monitoring, and up to two hours of fixes each month.",
-      },
-    ],
-    price: 7950,
-    extra:
-      "Android can follow as a second stage once the iPhone app is live. Apple charges its own developer fee of about €99 a year.",
+    price: 1950,
+    priceLine: "€1,950 set-up (first 3 clients €950)",
+    extra: "Anything unusual gets a written quote.",
   },
 ] as const;
 
@@ -169,7 +170,7 @@ export const VAT_NOTE =
   "We're not registered for VAT, so no VAT is added to these prices.";
 
 export const PRICE_NOTE =
-  "Prices are a starting point. Every project is different, so you get a fixed quote in writing after our first chat, before any work starts.";
+  "These are our set prices. If your project is unusual, you get a written quote after our first chat, before any work starts.";
 
 export const PROCESS = [
   {
@@ -217,7 +218,7 @@ export const STRENGTHS = [
     icon: "map-pin",
     title: "Local",
     description:
-      "Based in Cork, happy to meet in person, and working with businesses anywhere in Ireland.",
+      "Based in Cork, happy to meet in person, and working with businesses and clubs all over Ireland.",
   },
 ] as const;
 
@@ -244,7 +245,7 @@ export const PROJECTS: readonly Project[] = [
     name: "PADLR.",
     kinds: ["App", "Website"],
     summary:
-      "Our own padel app for iPhone: skill ratings, match logging and finding players, with its website at playpadlr.app.",
+      "Our own padel app for iPhone: skill ratings, match logging and finding players, with its website at playpadlr.app. Built and shipped by us, start to finish.",
     url: PADLR_SITE,
     page: "/work/padlr",
     app: APP_STORE_URL,
@@ -271,14 +272,6 @@ export const PROJECTS: readonly Project[] = [
     kinds: ["Website"],
     summary:
       "A new website for an electrical business, so customers can see what they do and get in touch.",
-    url: null,
-  },
-  {
-    slug: "luke-cahill-fitness",
-    name: "Luke Cahill Fitness",
-    kinds: ["Website"],
-    summary:
-      "A new website for a personal trainer, built to bring in new clients.",
     url: null,
   },
   {

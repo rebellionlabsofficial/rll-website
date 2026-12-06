@@ -11,18 +11,18 @@ import { pageMetadata } from "@/lib/metadata";
 import { breadcrumbs, founder } from "@/lib/structured-data";
 
 export const metadata = pageMetadata({
-  title: "About Rebel Lion Labs | Cork Web, App and AI Studio",
+  title: "About Rebel Lion Labs | Cork Web Design and AI Studio",
   absolute: true,
   description:
-    "Rebel Lion Labs is a Cork studio founded by Levent Arslan, an IT manager with a background in tech and cybersecurity. We build websites, apps and AI set-ups.",
+    "Rebel Lion Labs is a Cork studio founded by Levent Arslan, an IT manager with a background in tech and cybersecurity. We build websites for businesses and clubs, and set up AI for teams.",
   path: "/about",
 });
 
 const FACTS = [
   { label: "Based in", value: SITE.location },
   { label: "Founder", value: FOUNDER.name },
-  { label: "Builds", value: "Websites, apps, AI set-ups" },
-  { label: "First app", value: "PADLR. (padel)" },
+  { label: "Builds", value: "Websites, AI set-ups" },
+  { label: "Our own app", value: "PADLR. (padel)" },
 ];
 
 const initials = FOUNDER.name
@@ -48,9 +48,10 @@ export default function AboutPage() {
               <span className="accent text-lion">explained plainly.</span>
             </h1>
             <p className="rise rise-d2 mt-8 max-w-xl text-lg leading-relaxed text-ink-soft sm:text-xl">
-              {SITE.name}, or RL Labs for short, is a studio in Cork. We build
-              websites and apps, and we help small businesses get real use out
-              of AI without the risks.
+              {SITE.name}, or RL Labs for short, is a studio based in Cork,
+              working with businesses and clubs all over Ireland. We build
+              websites, and we help small teams get real use out of AI without
+              the risks.
             </p>
           </div>
           <div className="rise rise-d3 lg:col-span-5">
@@ -119,10 +120,12 @@ export default function AboutPage() {
               to the software you already use, and safe with your data.
             </p>
             <p>
-              Now we do the same for other businesses. We build websites for
-              local businesses, and we&apos;ve helped teams in Cork use ChatGPT
-              for event ideas, planning and new business ideas. If you&apos;d
-              like the same, we&apos;d be glad to hear from you.
+              PADLR. taught us how to build and ship something properly, and
+              we bring the same care to other people&apos;s websites. We build
+              websites for local businesses and for clubs, and we&apos;ve
+              helped teams in Cork use ChatGPT for event ideas, planning and
+              new business ideas. If you&apos;d like the same, we&apos;d be glad
+              to hear from you.
             </p>
             <Link
               href="/work/padlr"
@@ -158,7 +161,7 @@ export default function AboutPage() {
                 {FOUNDER.name} founded {SITE.name} and does the work. Outside RL
                 Labs, {FOUNDER.name.split(" ")[0]} is an IT manager, with a
                 background in tech and cybersecurity and hands-on experience
-                with Microsoft 365, AI tools and app development.
+                with Microsoft 365 and AI tools.
               </p>
               <p>
                 So every project gets the same care you&apos;d expect from an IT
@@ -177,8 +180,9 @@ export default function AboutPage() {
                 city and county.
               </p>
               <p>
-                For businesses elsewhere in Ireland, everything works well over
-                video calls, from the first chat to training your team.
+                For businesses and clubs elsewhere in Ireland, everything works
+                well over video calls, from the first chat to training your
+                team. AI set-up is done remotely.
               </p>
             </div>
           </div>
@@ -187,7 +191,7 @@ export default function AboutPage() {
 
       <CtaBand
         title="Let's talk about your project."
-        lead="Website, app or AI, the first chat is free and there's no obligation."
+        lead="Website or AI, the first chat is free and there's no obligation."
       >
         <ButtonLink href="/contact" variant="light" size="lg">
           Book a free chat

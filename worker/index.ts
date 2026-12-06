@@ -12,7 +12,7 @@
 // Keep in sync with WORK_TYPES in src/components/ContactForm.tsx.
 const WORK_TYPES = [
   "A website",
-  "An app",
+  "A club website",
   "AI for my business",
   "PADLR.",
   "Something else",

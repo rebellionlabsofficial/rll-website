@@ -1,6 +1,6 @@
-// Content for the focused service pages at /services/<id>. Each page targets
-// what Irish small businesses search for, and its Q&As feed both the visible
-// page and the FAQPage structured data, so the two can't drift apart.
+// Content for the focused service pages: /services/<id> for most, and /clubs
+// for club websites (which has its own page). Each page's Q&As feed both the
+// visible page and the FAQPage structured data, so the two can't drift apart.
 
 import { SERVICES } from "@/lib/constants";
 
@@ -19,6 +19,8 @@ interface Section {
 
 export interface ServicePage {
   id: ServiceId;
+  /** Where the page lives. Club websites have their own page at /clubs. */
+  path: string;
   /** Full <title>, keyword first. */
   metaTitle: string;
   metaDescription: string;
@@ -30,28 +32,35 @@ export interface ServicePage {
   serviceType: string;
   pricesHeading: string;
   sections: readonly Section[];
-  proof: { heading: string; slugs: readonly string[] };
+  proof?: { heading: string; slugs: readonly string[] };
   faqs: readonly Faq[];
 }
 
 export const SERVICE_PAGES: readonly ServicePage[] = [
   {
     id: "websites",
-    metaTitle: "Web Design Cork: Small Business Websites from €595 | RL Labs",
+    path: "/services/websites",
+    metaTitle: "Web Design for Small Businesses: €995, Care Included | RL Labs",
     metaDescription:
-      "Small business websites in Cork from €595, built for phones and Google, with a fixed quote, Google Business Profile set-up and a site you own. Free first chat.",
-    heading: ["Web design for small businesses", "in Cork."],
+      "Business websites of up to six pages for €995, built for phones and Google, with care at €49 a month included, a written quote and a site you own. Free first chat.",
+    heading: ["Web design for small businesses", "all over Ireland."],
     intro:
-      "We design and build websites for small businesses in Cork and across Munster. You get a fast site that works on phones, shows up properly on Google and makes it easy for customers to get in touch. You get a fixed price in writing before we start, and the site is yours.",
-    serviceName: "Small business web design in Cork",
+      "We're based in Cork and build websites for local businesses all over Ireland: trades, accountants, engineers, restaurants and any other small business. You get a fast site of up to six pages that works on phones, shows up properly on Google and makes it easy for customers to get in touch. Care is included, so it stays online and up to date.",
+    serviceName: "Small business web design",
     serviceType: "Web design",
-    pricesHeading: "Website packages and prices",
+    pricesHeading: "Business website price",
     sections: [
       {
-        heading: "New website or a redesign of your current one",
+        heading: "What care covers",
         paragraphs: [
-          "Already have a website that's slow, dated or hard to update? We can refresh it, move it to faster hosting, or rebuild it from scratch. When pages move, we redirect the old addresses so you keep the Google rankings you've built up.",
-          "We'll look at your current site in the free chat and tell you honestly which option makes sense. Redesigns are quoted once we've seen what you have.",
+          "Every website comes with care at €49 a month. It isn't optional, because a website that isn't looked after goes stale, and we'd rather yours didn't.",
+        ],
+        bullets: [
+          "Hosting",
+          "Domain renewal",
+          "Security updates",
+          "Backups",
+          "Up to 30 minutes of changes a month",
         ],
       },
       {
@@ -60,21 +69,33 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
           "Every site gets the basics right: clear page titles and descriptions, a sitemap, fast loading on phones and your Google Business Profile set up, so customers can find you on Google Maps. That gets you found for your business name and helps with local searches like yours.",
         ],
       },
+      {
+        heading: "New website or a redesign of your current one",
+        paragraphs: [
+          "Already have a website that's slow, dated or hard to update? We can rebuild it. When pages move, we redirect the old addresses so you keep the Google rankings you've built up.",
+          "We'll look at your current site in the free chat and tell you honestly what makes sense. Anything unusual gets a written quote.",
+        ],
+      },
     ],
     proof: {
-      heading: "Websites we've built",
-      slugs: ["mike-lynch-electrical", "luke-cahill-fitness", "padlr"],
+      heading: "Our work",
+      slugs: ["mike-lynch-electrical", "rebel-lion-labs", "padlr"],
     },
     faqs: [
       {
-        question: "How much does a small business website cost in Ireland?",
+        question: "How much does a small business website cost?",
         answer:
-          "Most small businesses in Ireland pay between about €600 and €2,500 for a website from a small studio. Template and AI site builders start lower, and agencies usually charge €2,500 to €6,000 or more. Our prices start at €595 for a one-page site, €1,195 for a site of up to five pages and €2,250 for an online shop. Hosting, backups and security updates cost from €39 a month.",
+          "A business website of up to six pages is €995 to set up. Every website also has care at €49 a month, which covers hosting, domain renewal, security updates, backups and up to 30 minutes of changes a month. We're not registered for VAT, so no VAT is added.",
+      },
+      {
+        question: "Is care really included in every website?",
+        answer:
+          "Yes. Care is €49 a month and comes with every website. It covers hosting, domain renewal, security updates, backups and up to 30 minutes of changes a month.",
       },
       {
         question: "How long does it take to build a website?",
         answer:
-          "A one-page site usually takes one to two weeks, and a five-page business site three to four weeks. The biggest factor is how quickly we get your wording and photos. You'll get a launch date in your written quote.",
+          "It usually takes a few weeks. The biggest factor is how quickly we get your wording and photos. You'll get a launch date in your written quote.",
       },
       {
         question: "Do I own my website and domain?",
@@ -84,7 +105,7 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
       {
         question: "Can you redesign or update my existing website?",
         answer:
-          "Yes. We can refresh an old site, move it to faster hosting, or rebuild it from scratch while keeping your Google rankings by redirecting old page addresses. We'll look at your current site in the free chat and tell you which option makes sense.",
+          "Yes. We can rebuild an old site while keeping your Google rankings by redirecting old page addresses. We'll look at your current site in the free chat and tell you what makes sense.",
       },
       {
         question: "Will my website show up on Google?",
@@ -94,69 +115,85 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
     ],
   },
   {
-    id: "ai",
-    metaTitle: "AI Set-up and Training in Cork: Copilot, ChatGPT | RL Labs",
+    id: "clubs",
+    path: "/clubs",
+    metaTitle: "Club Websites for GAA, Rugby, Soccer and Golf Clubs | RL Labs",
     metaDescription:
-      "We set up Microsoft Copilot, Gemini, ChatGPT, Claude and Claude Code for Irish businesses, connect them to your software and train your team. From €750.",
-    heading: ["AI set-up and training for businesses", "in Cork."],
+      "Club websites from €395 that work with Foireann, Clubforce, ClubZap, Sportlomo and tee booking, looked after for €49 a month. First 3 clubs pay no set-up fee.",
+    heading: ["A club website that", "stays alive."],
     intro:
-      "We set up AI tools for small businesses in Cork and across Ireland, and train your team to use them well. That might be Microsoft 365 Copilot connected to your email and SharePoint, Gemini in Google Workspace, a ChatGPT or Claude workspace with assistants that know your business, automations that link AI to the apps you already use, or Claude Code for your developers.",
-    serviceName: "AI set-up, integration and training for businesses in Cork",
+      "We build websites for GAA, rugby, soccer and other clubs, and for golf clubs. They work with what your club already uses, and for €49 a month a named local person looks after them, so they don't go stale when a volunteer moves on.",
+    serviceName: "Club website design and care",
+    serviceType: "Web design for sports clubs",
+    pricesHeading: "Club website prices",
+    sections: [],
+    faqs: [
+      {
+        question: "Do you replace Foireann, Clubforce, ClubZap or Sportlomo?",
+        answer:
+          "No. We build a club site that works with what the club already uses, and we link to those systems. They carry on doing what they do. Your site is the front door that members, parents and visitors find on Google.",
+      },
+      {
+        question: "How much does a club website cost?",
+        answer:
+          "A club website is €395 to set up, and a golf club website is €1,250. Every website has care at €49 a month, and clubs can pay it yearly for €588. The first 3 clubs pay no set-up fee. We're not registered for VAT, so no VAT is added.",
+      },
+      {
+        question: "What does the €49 a month cover?",
+        answer:
+          "Hosting, domain renewal, security updates, backups and up to 30 minutes of changes a month. It's included with every website, and a named local person looks after it.",
+      },
+      {
+        question: "What happens when our committee changes?",
+        answer:
+          "Nothing breaks. The site doesn't depend on one volunteer, because we look after the hosting, the domain renewal, the security updates and the backups. A new PRO or secretary can post news without having to learn how it all works.",
+      },
+      {
+        question: "What does the golf club package include?",
+        answer:
+          "A golf club website is €1,250 to set up. It has more pages than a standard club site, including course and visitor pages, and a link to your tee-booking system, such as BRS Golf or another provider.",
+      },
+      {
+        question: "What does being a founding club involve?",
+        answer:
+          "The first 3 clubs pay no set-up fee, in return for being a case study. We'll agree exactly what that involves in your written quote, before any work starts. Care is still €49 a month.",
+      },
+      {
+        question: "Can a sponsor pay for the website?",
+        answer:
+          "Yes, if your club asks one. We'll add a “Website supported by…” credit for your sponsor on the site.",
+      },
+    ],
+  },
+  {
+    id: "ai",
+    path: "/services/ai",
+    metaTitle: "AI Set-up for Your Team: ChatGPT, Claude or Copilot | RL Labs",
+    metaDescription:
+      "We set up ChatGPT Team, Claude Team or Microsoft Copilot for your team, write your AI use policy and run a 90-minute live training session online. €1,950, done remotely.",
+    heading: ["AI set-up for your team,", "done remotely."],
+    intro:
+      "We set up AI tools for teams all over Ireland. We choose and set up ChatGPT Team or Claude Team (or Microsoft Copilot, if you already have Microsoft 365), connect it to your files and email where that makes sense, write your AI use policy, and train your team in one live 90-minute session online, in the evening.",
+    serviceName: "AI set-up and training for teams",
     serviceType: "AI consulting and training",
-    pricesHeading: "AI set-up and training packages",
+    pricesHeading: "AI set-up price",
     sections: [
       {
-        heading: "Microsoft 365 Copilot and Google Gemini set-up",
+        heading: "What you get",
         paragraphs: [
-          "If your business runs on Microsoft 365 or Google Workspace, the AI you need is often already there. We get it working properly:",
+          "One fixed price covers the whole job, and it's all done remotely:",
         ],
         bullets: [
-          "Choose the right licences, so you don't pay for features nobody uses",
-          "Check SharePoint, OneDrive and Drive sharing first, so Copilot or Gemini can't surface files people shouldn't see",
-          "Set up Copilot in Outlook, Teams, Word and Excel, or Gemini in Gmail, Docs and Sheets",
-          "Build Copilot agents in Copilot Studio, or Gemini Gems, that answer questions from your own documents",
+          "ChatGPT Team or Claude Team set up properly for your team, or Microsoft Copilot if you already have Microsoft 365",
+          "Connected to your files and email where sensible",
+          "Your AI use policy, written with you",
+          "One 90-minute live training session online, in the evening, so it doesn't eat into the working day",
         ],
       },
       {
-        heading: "ChatGPT and Claude workspaces for your team",
+        heading: "Rules that keep your data safe",
         paragraphs: [
-          "For teams that want ChatGPT or Claude, we set up a business workspace rather than personal accounts, so your data is handled under business terms and everyone shares the same tools.",
-        ],
-        bullets: [
-          "ChatGPT Business or Claude Team accounts, with the right data settings",
-          "Connections to Google Drive, SharePoint, Slack and other apps you use",
-          "Custom GPTs and Claude Projects loaded with your price lists, policies and templates",
-          "Claude skills and shared prompts for the jobs you do every week",
-        ],
-      },
-      {
-        heading: "Automations and AI agents",
-        paragraphs: [
-          "We connect AI to the apps you run your business on, using Zapier, Make, Power Automate or n8n, and MCP connectors that let assistants work directly with your tools. Typical jobs:",
-        ],
-        bullets: [
-          "Drafting replies to new enquiries from your website or inbox",
-          "Turning meeting notes into tasks in your project or CRM tool",
-          "Filling quotes, reports and documents from form answers",
-          "Answering common customer questions from your own information",
-        ],
-      },
-      {
-        heading: "Claude Code for technical teams",
-        paragraphs: [
-          "If your team writes code or manages technical systems, Claude Code can take on real engineering work. We install and configure it properly and show your developers how to use it day to day.",
-        ],
-        bullets: [
-          "Plugins and skills for your stack and the way your team works",
-          "MCP servers connecting Claude Code to GitHub, your issue tracker and internal tools",
-          "Project instructions (CLAUDE.md), hooks and permission settings, so it follows your rules",
-          "Training on planning work, reviewing changes and keeping it safe in your repositories",
-        ],
-      },
-      {
-        heading: "Training that sticks, and rules that keep your data safe",
-        paragraphs: [
-          "Every set-up includes hands-on training built around your team's own tasks, so people keep using the tools after we leave. We also write a one-page AI use policy with you and keep a record of who was trained, which supports the EU AI Act's AI literacy requirement. We don't issue certificates, and no training on its own makes a business compliant.",
+          "Every set-up includes a written AI use policy, so your team knows what they can and can't put into AI tools. That supports the EU AI Act's AI literacy requirement. We don't issue certificates, and no training on its own makes a business compliant.",
         ],
       },
     ],
@@ -166,84 +203,29 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
     },
     faqs: [
       {
-        question: "Can you connect AI to the software we already use?",
+        question: "How much does AI set-up cost?",
         answer:
-          "Usually, yes. Copilot and Gemini work inside Microsoft 365 and Google Workspace. ChatGPT and Claude connect to apps like Google Drive, SharePoint and Slack, and tools like Zapier, Make, Power Automate, n8n and MCP connectors link AI to most business software. We'll tell you in the free chat what's possible with your set-up.",
+          "AI set-up for your team is €1,950. The first 3 clients pay €950, in return for a written testimonial. It's done remotely, and it includes the set-up, your AI use policy and one 90-minute live training session online in the evening. We're not registered for VAT, so no VAT is added.",
       },
       {
-        question: "Do you set up Microsoft 365 Copilot?",
+        question: "Which AI tool should my team use?",
         answer:
-          "Yes. We help you choose the right licences, check your SharePoint and OneDrive sharing so Copilot can't surface files it shouldn't, set it up in Outlook, Teams, Word and Excel, and train your team. We can also build Copilot agents in Copilot Studio that answer questions from your own documents.",
+          "We set up ChatGPT Team or Claude Team, or Microsoft Copilot if you already have Microsoft 365. We'll tell you in the free chat which fits how your team works. The right business plan matters more than the brand, because it decides how your data is handled.",
       },
       {
-        question: "What is Claude Code, and does my business need it?",
+        question: "Can you connect AI to our files and email?",
         answer:
-          "Claude Code is Anthropic's AI tool for software development. It can read a codebase, make changes, run tests and work with GitHub. It's worth it for teams that write code or manage technical systems. We install it with the plugins, skills and MCP connectors your team needs, and train your developers to use it safely.",
-      },
-      {
-        question: "Which AI tool should my business use?",
-        answer:
-          "Usually the one that fits the software you already pay for: Copilot if you use Microsoft 365, Gemini if you use Google Workspace, and ChatGPT or Claude otherwise. The right business plan matters more than the brand, because it decides how your data is handled.",
+          "Where it makes sense, yes. We connect the tool to your files and email, and we'll tell you in the free chat what's sensible for your set-up and what's better left out.",
       },
       {
         question: "Is it safe to put business information into ChatGPT?",
         answer:
-          "It depends on the plan and the settings. Business plans such as ChatGPT Business and Enterprise, Microsoft 365 Copilot with a work account, Gemini in Google Workspace and Claude's Team and Enterprise plans don't use your data to train their models by default. Free and personal accounts may, unless you turn that off. Whatever the plan, don't paste in customer personal data, passwords or confidential figures unless your AI use policy allows it.",
+          "It depends on the plan and the settings. Business plans such as ChatGPT Team and Enterprise, Microsoft 365 Copilot with a work account and Claude's Team and Enterprise plans don't use your data to train their models by default. Free and personal accounts may, unless you turn that off. Whatever the plan, don't paste in customer personal data, passwords or confidential figures unless your AI use policy allows it.",
       },
       {
         question: "What does the EU AI Act mean for a small business?",
         answer:
-          "If your staff use AI tools at work, the EU AI Act asks you to take steps to support their AI literacy, so they understand the tools well enough to use them safely. This has applied since 2 February 2025, and there's no exemption for small businesses. No certificate is required. A short training session, a written AI use policy and a record of who was trained is a sensible way to show you've taken those steps.",
-      },
-    ],
-  },
-  {
-    id: "apps",
-    metaTitle: "iPhone App Developer in Cork: MVP from €7,950 | RL Labs",
-    metaDescription:
-      "Native iPhone apps built in Cork, from a €950 discovery sprint to an App Store-ready first version from €7,950. Fixed price, paid in stages.",
-    heading: ["iPhone app development", "in Cork."],
-    intro:
-      "We design and build native iPhone apps for businesses and founders in Cork and across Ireland. We took our own app, PADLR., from first sketch to the App Store, and we bring the same process to yours: a short discovery sprint, a fixed price, then a build paid in stages.",
-    serviceName: "iPhone app development in Cork",
-    serviceType: "iOS app development",
-    pricesHeading: "App development packages and prices",
-    sections: [
-      {
-        heading: "How an app project works",
-        paragraphs: [
-          "Apps are built in stages, so you only commit to one at a time.",
-        ],
-        bullets: [
-          "Discovery sprint: two days to turn your idea into screen designs, a written spec and a fixed price",
-          "First version: the core features your users need, built natively for iPhone and tested",
-          "App Store: we handle submission and Apple's review",
-          "Care: updates for new iOS versions, monitoring and fixes after launch",
-        ],
-      },
-      {
-        heading: "What about Android?",
-        paragraphs: [
-          "We build native iPhone apps first. Once your iPhone app is live and proving itself, Android can follow as a second stage, quoted separately.",
-        ],
-      },
-    ],
-    proof: { heading: "Case study: PADLR.", slugs: ["padlr"] },
-    faqs: [
-      {
-        question: "How much does it cost to build an app in Ireland?",
-        answer:
-          "Small Irish studios typically quote €5,000 to €25,000 for a first version of an app, and larger agencies €25,000 to €40,000 or more per platform. Our discovery sprint costs €950 and gives you screen designs and a fixed price. A focused first iPhone app starts at €7,950. Apple also charges about €99 a year for a developer account.",
-      },
-      {
-        question: "Do you build Android apps?",
-        answer:
-          "We build native iPhone apps first. Once your iPhone app is live and proving itself, Android can follow as a second stage, quoted separately.",
-      },
-      {
-        question: "What happens in the discovery sprint?",
-        answer:
-          "Over two days we turn your idea into screen designs, a written spec and a fixed quote for the build. It costs €950, and that's credited in full if you go ahead with the build.",
+          "If your staff use AI tools at work, the EU AI Act asks you to take steps to support their AI literacy, so they understand the tools well enough to use them safely. This has applied since 2 February 2025, and there's no exemption for small businesses. No certificate is required. A written AI use policy and a training session are a sensible way to show you've taken those steps.",
       },
     ],
   },

@@ -56,16 +56,11 @@ export const organization: Exclude<ProfessionalService, string> = {
   knowsAbout: [
     "Web design",
     "Website development",
-    "iOS app development",
+    "Club websites",
+    "Website hosting and care",
     "AI training for small businesses",
-    "Microsoft 365 Copilot set-up",
-    "Copilot Studio",
-    "Claude Code",
-    "Model Context Protocol (MCP)",
-    "AI automation",
     "ChatGPT",
     "Claude",
-    "Google Gemini",
     "Microsoft Copilot",
     "AI use policies",
     "EU AI Act AI literacy",
@@ -89,9 +84,7 @@ export const founder: Exclude<Person, string> = {
     "IT management",
     "Cybersecurity",
     "Microsoft 365",
-    "iOS development",
     "AI adoption",
-    "Claude Code",
   ],
   address: {
     "@type": "PostalAddress",
@@ -106,9 +99,10 @@ function offers(id: string): Offer[] {
   return service.packages.map((pkg) => ({
     "@type": "Offer",
     name: pkg.name,
-    description: pkg.description,
+    description:
+      "founding" in pkg ? `${pkg.description} ${pkg.founding}` : pkg.description,
     priceSpecification:
-      "unit" in pkg
+      pkg.unit === "a month"
         ? {
             "@type": "UnitPriceSpecification",
             price: pkg.price,
@@ -117,7 +111,7 @@ function offers(id: string): Offer[] {
           }
         : {
             "@type": "PriceSpecification",
-            minPrice: pkg.price,
+            price: pkg.price,
             priceCurrency: "EUR",
           },
   }));
@@ -127,11 +121,11 @@ export function serviceNode(page: ServicePage): Service {
   const service = SERVICES.find((s) => s.id === page.id);
   return {
     "@type": "Service",
-    "@id": `${SITE.url}/services/${page.id}#service`,
+    "@id": `${SITE.url}${page.path}#service`,
     name: page.serviceName,
     serviceType: page.serviceType,
     description: service?.summary,
-    url: `${SITE.url}/services/${page.id}`,
+    url: `${SITE.url}${page.path}`,
     provider: publisher,
     areaServed: [...AREA_SERVED],
     offers: offers(page.id),

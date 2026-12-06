@@ -3,3 +3,7 @@
 
 # /products became the PADLR. case study; keep old links and search results working.
 /products /work/padlr 301
+
+# The apps service was removed; old links and search results go to the services page.
+/services/apps /services 301
+/services/apps/ /services 301

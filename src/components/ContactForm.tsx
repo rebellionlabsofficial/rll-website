@@ -8,7 +8,7 @@ import { SITE } from "@/lib/constants";
 // Keep in sync with WORK_TYPES in worker/index.ts, which checks each enquiry.
 const WORK_TYPES = [
   "A website",
-  "An app",
+  "A club website",
   "AI for my business",
   "PADLR.",
   "Something else",

@@ -1,11 +1,11 @@
 import { SERVICES } from "@/lib/constants";
-import { fromPrice } from "@/lib/format";
+import { euro } from "@/lib/format";
 
 interface ServicePackagesProps {
   id: (typeof SERVICES)[number]["id"];
 }
 
-// The packages and starting prices for one service, as shown on /services and
+// The prices for one service, as shown on /services and
 // on that service's own page.
 export default function ServicePackages({ id }: ServicePackagesProps) {
   const service = SERVICES.find((s) => s.id === id);
@@ -23,18 +23,18 @@ export default function ServicePackages({ id }: ServicePackagesProps) {
                 {pkg.name}
               </h3>
               <p className="font-semibold text-lion">
-                {fromPrice(pkg.price)}
-                {"unit" in pkg && (
-                  <span className="font-normal text-ink-muted">
-                    {" "}
-                    {pkg.unit}
-                  </span>
-                )}
+                {euro(pkg.price)}
+                <span className="font-normal text-ink-muted"> {pkg.unit}</span>
               </p>
             </div>
             <p className="mt-1.5 text-[15px] leading-relaxed text-ink-soft">
               {pkg.description}
             </p>
+            {"founding" in pkg && (
+              <p className="mt-3 rounded-xl bg-lion-tint px-3.5 py-2.5 text-sm font-medium text-ink">
+                {pkg.founding}
+              </p>
+            )}
           </li>
         ))}
       </ul>

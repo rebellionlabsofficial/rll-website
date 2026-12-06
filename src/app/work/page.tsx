@@ -7,9 +7,9 @@ import { pageMetadata } from "@/lib/metadata";
 import { breadcrumbs } from "@/lib/structured-data";
 
 export const metadata = pageMetadata({
-  title: "Work: Websites, Apps and AI Projects in Cork",
+  title: "Work: PADLR., Websites and AI Projects",
   description:
-    "Projects by Rebel Lion Labs: the PADLR. padel app, websites for local businesses, and ChatGPT set-ups for Cork businesses Your Best Life and All About Cork.",
+    "Projects by Rebel Lion Labs: PADLR., our own padel app, a website for a local business, and ChatGPT set-ups for Your Best Life and All About Cork.",
   path: "/work",
 });
 
@@ -29,8 +29,8 @@ export default function WorkPage() {
             What we&apos;ve <span className="accent text-lion">built.</span>
           </h1>
           <p className="rise rise-d2 mt-8 max-w-2xl text-lg leading-relaxed text-ink-soft sm:text-xl">
-            An iPhone app, websites for local businesses, and AI set-ups for
-            teams in Cork. New projects are added as they launch.
+            PADLR., our own iPhone app, a website for a local business, and AI
+            set-ups for teams in Cork. New projects are added as they launch.
           </p>
         </div>
       </section>
@@ -42,7 +42,7 @@ export default function WorkPage() {
       </section>
 
       <CtaBand
-        title="Could your business be next?"
+        title="Could your business or club be next?"
         lead="Tell us what you need. The first chat is free."
       >
         <ButtonLink href="/contact" variant="light" size="lg">

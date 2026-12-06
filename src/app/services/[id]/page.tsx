@@ -13,11 +13,14 @@ import { pageMetadata } from "@/lib/metadata";
 import { SERVICE_PAGES, servicePage } from "@/lib/service-pages";
 import { breadcrumbs, faqPage, serviceNode } from "@/lib/structured-data";
 
-// Only the three services exist; anything else is a 404.
+// Only the services with a page under /services exist; anything else is a 404.
+// Club websites live at /clubs.
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return SERVICE_PAGES.map((page) => ({ id: page.id }));
+  return SERVICE_PAGES.filter((page) => page.path.startsWith("/services/")).map(
+    (page) => ({ id: page.id }),
+  );
 }
 
 interface Props {
@@ -31,22 +34,22 @@ export async function generateMetadata({ params }: Props) {
     title: page.metaTitle,
     absolute: true,
     description: page.metaDescription,
-    path: `/services/${page.id}`,
+    path: page.path,
   });
 }
 
 const QUESTIONS_HEADING = {
   websites: "Questions about websites",
+  clubs: "Questions about club websites",
   ai: "Questions about AI",
-  apps: "Questions about apps",
 } as const;
 
 export default async function ServiceDetailPage({ params }: Props) {
   const page = servicePage((await params).id);
   const service = SERVICES.find((s) => s.id === page?.id);
-  if (!page || !service) notFound();
+  if (!page || !service || !page.path.startsWith("/services/")) notFound();
 
-  const path = `/services/${page.id}`;
+  const path = page.path;
 
   return (
     <>
@@ -149,16 +152,18 @@ export default async function ServiceDetailPage({ params }: Props) {
         </section>
       ))}
 
-      <section className="border-t border-line bg-canvas-deep py-24 sm:py-32">
-        <div className="container-page">
-          <div className="reveal">
-            <SectionHeading eyebrow="Our work" title={page.proof.heading} />
+      {page.proof && (
+        <section className="border-t border-line bg-canvas-deep py-24 sm:py-32">
+          <div className="container-page">
+            <div className="reveal">
+              <SectionHeading eyebrow="Our work" title={page.proof.heading} />
+            </div>
+            <div className="mt-12">
+              <ProjectCards slugs={page.proof.slugs} />
+            </div>
           </div>
-          <div className="mt-12">
-            <ProjectCards slugs={page.proof.slugs} />
-          </div>
-        </div>
-      </section>
+        </section>
+      )}
 
       <section className="py-24 sm:py-32">
         <div className="container-page">

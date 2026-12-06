@@ -52,11 +52,11 @@ export default function Home() {
               eyebrow="Recent work"
               title={
                 <>
-                  Built for real{" "}
-                  <span className="accent text-lion">businesses.</span>
+                  Built and{" "}
+                  <span className="accent text-lion">shipped.</span>
                 </>
               }
-              lead="Websites, an app and AI set-ups for businesses in Cork and beyond."
+              lead="Our own app, a website and AI set-ups for teams in Cork and beyond."
             />
             <ButtonLink href="/work" variant="secondary">
               See all the work
