@@ -22,7 +22,7 @@ export const metadata = pageMetadata({
 });
 
 const POINTS = [
-  "The first 3 clubs on the €395 club website pay no set-up fee",
+  "Our first club pays no set-up fee, in return for being our case study",
   "Works with the systems your club already uses",
   "Sponsors page, fixtures links and club news, built for phones",
 ];

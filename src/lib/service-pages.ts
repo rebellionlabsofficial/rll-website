@@ -119,7 +119,7 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
     path: "/clubs",
     metaTitle: "Club Websites for GAA, Rugby, Soccer and Golf Clubs | RL Labs",
     metaDescription:
-      "Club websites from €395 that work with Foireann, Clubforce, ClubZap, Sportlomo and tee booking, looked after for €49 a month. First 3 clubs pay no set-up fee.",
+      "Club websites from €395 that work with Foireann, Clubforce, ClubZap, Sportlomo and tee booking, looked after for €49 a month. Our first club pays no set-up fee.",
     heading: ["A club website that", "stays alive."],
     intro:
       "We build websites for GAA, rugby, soccer and other clubs, and for golf clubs. They work with what your club already uses, and for €49 a month we look after them, so they don't go stale when a volunteer moves on.",
@@ -154,9 +154,9 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
           "A golf club website is €1,250 to set up. It includes course, visitor and green-fee pages, plus your tee-booking link, such as BRS Golf or another provider.",
       },
       {
-        question: "What does being a founding club involve?",
+        question: "What does being our first club involve?",
         answer:
-          "The first 3 clubs on the €395 club website pay no set-up fee, in return for being a case study. The golf club website isn't part of this offer. We'll agree exactly what that involves in your written quote, before any work starts. Care is still €49 a month.",
+          "Our first club pays no set-up fee for the €395 club website, in return for being our case study. It's one club only, and the golf club website isn't part of the offer. We'll agree exactly what that involves in your written quote, before any work starts. Care is still €49 a month.",
       },
       {
         question: "Can a sponsor pay for the website?",

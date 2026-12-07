@@ -114,7 +114,7 @@ export const SERVICES = [
         description:
           "For GAA, rugby, soccer and similar clubs.",
         founding:
-          "The first 3 clubs on the €395 club website pay no set-up fee, in return for being a case study.",
+          "Our first club pays no set-up fee for the €395 club website, in return for being our case study. Care is still €49 a month.",
       },
       {
         name: "Golf club website",
@@ -131,7 +131,7 @@ export const SERVICES = [
       },
     ],
     price: 395,
-    priceLine: "€395 set-up (no set-up fee for the first 3 clubs), golf clubs €1,250",
+    priceLine: "€395 set-up (no set-up fee for our first club), golf clubs €1,250",
     extra:
       "Care at €49 a month comes with every website. Anything unusual gets a written quote.",
   },
