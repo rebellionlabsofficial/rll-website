@@ -44,6 +44,14 @@ export const organization: Exclude<ProfessionalService, string> = {
   image: `${SITE.url}/og-image.png`,
   email: SITE.email,
   description: SITE.description,
+  slogan: SITE.tagline,
+  contactPoint: {
+    "@type": "ContactPoint",
+    contactType: "sales",
+    email: SITE.email,
+    areaServed: "IE",
+    availableLanguage: "English",
+  },
   address: {
     "@type": "PostalAddress",
     addressLocality: "Cork",
@@ -55,7 +63,10 @@ export const organization: Exclude<ProfessionalService, string> = {
   founder: { "@id": FOUNDER_ID },
   knowsAbout: [
     "Web design",
+    "Web design in Cork",
     "Website development",
+    "Local SEO",
+    "Google Business Profile",
     "Club websites",
     "Website hosting and care",
     "AI training for small businesses",
@@ -68,7 +79,7 @@ export const organization: Exclude<ProfessionalService, string> = {
     "Information security",
   ],
   brand: { "@type": "Brand", name: "PADLR" },
-  sameAs: [SITE.linkedin],
+  sameAs: [SITE.linkedin, SITE.instagram, SITE.facebook],
 };
 
 export const founder: Exclude<Person, string> = {

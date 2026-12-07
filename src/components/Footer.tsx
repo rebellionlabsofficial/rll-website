@@ -15,6 +15,7 @@ const PADLR_LINKS = [
 
 const SERVICE_LINKS = [
   { label: "Web design", href: "/services/websites" },
+  { label: "Web design in Cork", href: "/web-design-cork" },
   { label: "Club websites", href: "/clubs" },
   { label: "AI set-up", href: "/services/ai" },
 ];

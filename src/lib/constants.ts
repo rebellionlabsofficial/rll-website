@@ -15,7 +15,7 @@ export const SITE = {
   short: "RL Labs",
   tagline: "Websites for businesses and clubs, and practical AI.",
   // Home page <title>. Other pages use "<page title> | Rebel Lion Labs".
-  title: "Cork Web Design for Businesses and Clubs | Rebel Lion Labs",
+  title: "Rebel Lion Labs | Web Design and AI Set-up in Cork, Ireland",
   description:
     "Rebel Lion Labs is a studio in Cork building websites for businesses and clubs all over Ireland, and setting up ChatGPT, Claude or Copilot for teams. Free first chat.",
   url: "https://rebellionlabs.app",
@@ -23,6 +23,8 @@ export const SITE = {
   email: "levent@rebellionlabs.app",
   location: "Cork, Ireland",
   linkedin: "https://www.linkedin.com/company/rebel-lion-labs/",
+  instagram: "https://www.instagram.com/rebel.lion.labs/",
+  facebook: "https://www.facebook.com/profile.php?id=61594537967580",
 } as const;
 
 export const FOUNDER = {

@@ -15,6 +15,8 @@ interface Section {
   heading: string;
   paragraphs: readonly string[];
   bullets?: readonly string[];
+  /** Optional button under the section, for an internal link. */
+  link?: { href: string; label: string };
 }
 
 export interface ServicePage {
@@ -27,6 +29,10 @@ export interface ServicePage {
   /** H1, split so the end can be set in the accent style. */
   heading: [string, string];
   intro: string;
+  /** Small label above the H1; defaults to the service title. */
+  eyebrow?: string;
+  /** Heading over the Q&As; defaults to one per service. */
+  questionsHeading?: string;
   /** Name and type used in the Service structured data. */
   serviceName: string;
   serviceType: string;
@@ -40,7 +46,7 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
   {
     id: "websites",
     path: "/services/websites",
-    metaTitle: "Web Design for Small Businesses: €995 + €49 a Month Care | RL Labs",
+    metaTitle: "Small Business Web Design in Ireland from €995 | RL Labs",
     metaDescription:
       "Business websites of up to six pages for €995, built for phones and Google, with care at €49 a month with every website, a written quote and a site you own. Free first chat.",
     heading: ["Web design for small businesses", "all over Ireland."],
@@ -75,6 +81,13 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
           "Already have a website that's slow, dated or hard to update? We can rebuild it. When pages move, we redirect the old addresses so you keep the Google rankings you've built up.",
           "We'll look at your current site in the free chat and tell you honestly what makes sense. Anything unusual gets a written quote.",
         ],
+      },
+      {
+        heading: "Based in Cork",
+        paragraphs: [
+          "We're a Cork studio, so if your business is in Cork city or county we can meet you in person. Everywhere else in Ireland, we work over video calls.",
+        ],
+        link: { href: "/web-design-cork", label: "Web design in Cork" },
       },
     ],
     proof: {
@@ -117,7 +130,7 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
   {
     id: "clubs",
     path: "/clubs",
-    metaTitle: "Club Websites for GAA, Rugby, Soccer and Golf Clubs | RL Labs",
+    metaTitle: "Club Websites in Cork and Ireland: GAA, Rugby, Golf | RL Labs",
     metaDescription:
       "Club websites from €395 that work with Foireann, Clubforce, ClubZap, Sportlomo and tee booking, looked after for €49 a month. Our first club pays no set-up fee.",
     heading: ["A club website that", "stays alive."],
@@ -168,7 +181,7 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
   {
     id: "ai",
     path: "/services/ai",
-    metaTitle: "AI Set-up for Your Team: ChatGPT, Claude or Copilot | RL Labs",
+    metaTitle: "AI Set-up for Teams in Ireland: ChatGPT, Claude, Copilot | RL Labs",
     metaDescription:
       "We set up ChatGPT Business, Claude Team or Microsoft Copilot for your team, write your AI use policy and run a 90-minute live training session online. €1,950, done remotely.",
     heading: ["AI set-up for your team,", "done remotely."],
@@ -231,6 +244,98 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
     ],
   },
 ];
+
+// The Cork landing page: the same business website offer as
+// /services/websites, written for people searching for a web designer in Cork.
+// It isn't in SERVICE_PAGES, so servicePage("websites") still finds the
+// national page.
+export const CORK_PAGE: ServicePage = {
+  id: "websites",
+  path: "/web-design-cork",
+  metaTitle: "Web Design Cork: Business Websites from €995 | RL Labs",
+  metaDescription:
+    "Web design in Cork by Rebel Lion Labs, a Cork studio. Fast websites for Cork businesses and clubs: €995 set-up, care €49 a month, a written quote and a free first chat.",
+  eyebrow: "Web design in Cork",
+  heading: ["Web design in Cork,", "from a Cork studio."],
+  intro:
+    "Rebel Lion Labs is a web design studio based in Cork. We build websites for Cork businesses, from trades and accountants to engineers and restaurants, and for clubs around the county. A business website is €995 to set up, and care is €49 a month. The first chat is free, by phone or over a coffee in Cork.",
+  questionsHeading: "Questions about web design in Cork",
+  serviceName: "Web design in Cork",
+  serviceType: "Web design",
+  pricesHeading: "Website price",
+  sections: [
+    {
+      heading: "Why use a web designer in Cork",
+      paragraphs: [
+        "You can sit down with us and talk it through, instead of filling in a form for an agency you'll never meet. Levent, our founder, builds your site and looks after it, so you always know who to call.",
+        "We know the Cork market, and we set your site up for the way Cork customers search: your town in the page titles, your Google Business Profile set up for your service area, and pages that load fast on a phone.",
+      ],
+    },
+    {
+      heading: "Where we work in County Cork",
+      paragraphs: [
+        "Cork city and all over the county, including Ballincollig, Bishopstown, Douglas, Blarney, Carrigaline, Cobh, Midleton, Youghal, Fermoy, Mallow, Macroom, Kinsale, Bandon, Clonakilty and West Cork.",
+        "Outside Cork, we work with businesses all over Ireland over video calls.",
+      ],
+    },
+    {
+      heading: "Built to be found when people in Cork search",
+      paragraphs: [
+        "Most people find a local business on Google Maps or in the local results under it. Nobody can honestly guarantee a ranking, but every website we build gets the local basics right, and reviews from your customers do the rest:",
+      ],
+      bullets: [
+        "Your Google Business Profile set up, with your service area, hours and photos",
+        "Your business name, area and contact details the same everywhere they appear",
+        "Clear page titles and descriptions that say what you do and where",
+        "Structured data, so Google and AI search tools understand your business",
+        "Fast loading on phones, and a sitemap so Google finds every page",
+      ],
+    },
+    {
+      heading: "Club websites in Cork",
+      paragraphs: [
+        "We also build websites for GAA, rugby, soccer and golf clubs. A club website is €395 to set up and works with Foireann, Clubforce, ClubZap, Sportlomo and tee booking.",
+      ],
+      link: { href: "/clubs", label: "Club websites" },
+    },
+  ],
+  proof: {
+    heading: "Recent work",
+    slugs: ["mike-lynch-electrical", "all-about-cork", "your-best-life"],
+  },
+  faqs: [
+    {
+      question: "How much does a website cost in Cork?",
+      answer:
+        "With us, a business website of up to six pages is €995 to set up, plus care at €49 a month for hosting, domain renewal, security updates, backups and up to 30 minutes of changes a month. Club websites are €395, and golf club websites €1,250. Prices across Ireland vary widely, from a few hundred euro for a template site to several thousand for a large custom build. We're not registered for VAT, so no VAT is added.",
+    },
+    {
+      question: "Are you based in Cork?",
+      answer:
+        "Yes. Rebel Lion Labs is based in Cork, and our founder, Levent Arslan, meets clients in person around Cork city and county. We work with businesses all over Ireland too, over video calls.",
+    },
+    {
+      question: "How long does it take to build a website?",
+      answer:
+        "Usually a few weeks. The biggest factor is how quickly we get your wording and photos. You'll get a launch date in your written quote before any work starts.",
+    },
+    {
+      question: "Can you help my business show up on Google Maps in Cork?",
+      answer:
+        "Yes. We set up your Google Business Profile with your service area, hours, photos and website, and make sure your details match everywhere they appear. Reviews from your customers matter most after that, so we'll show you an easy way to ask for them.",
+    },
+    {
+      question: "Can you redesign my old website?",
+      answer:
+        "Yes. We rebuild old websites and redirect the old page addresses, so you keep the Google rankings you've built up. We'll look at your current site in the free chat and tell you honestly what makes sense.",
+    },
+    {
+      question: "Do I own my website?",
+      answer:
+        "Yes. Your domain is registered in your name, and the content and design are yours. Care runs month to month, with no minimum term. If you leave, we hand everything over.",
+    },
+  ],
+};
 
 export function servicePage(id: string): ServicePage | undefined {
   return SERVICE_PAGES.find((page) => page.id === id);

@@ -15,7 +15,7 @@ const PAGES: {
 }[] = [
   {
     path: "",
-    lastModified: "2026-12-06",
+    lastModified: "2026-12-07",
     changeFrequency: "monthly",
     priority: 1,
   },
@@ -27,19 +27,25 @@ const PAGES: {
   },
   {
     path: "/services/websites",
-    lastModified: "2026-12-06",
+    lastModified: "2026-12-07",
     changeFrequency: "monthly",
     priority: 0.9,
   },
   {
     path: "/services/ai",
-    lastModified: "2026-12-06",
+    lastModified: "2026-12-07",
+    changeFrequency: "monthly",
+    priority: 0.9,
+  },
+  {
+    path: "/web-design-cork",
+    lastModified: "2026-12-07",
     changeFrequency: "monthly",
     priority: 0.9,
   },
   {
     path: "/clubs",
-    lastModified: "2026-12-06",
+    lastModified: "2026-12-07",
     changeFrequency: "monthly",
     priority: 0.9,
   },
