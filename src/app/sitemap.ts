@@ -62,6 +62,24 @@ const PAGES: {
     priority: 0.7,
   },
   {
+    path: "/guides",
+    lastModified: "2026-12-07",
+    changeFrequency: "monthly",
+    priority: 0.7,
+  },
+  {
+    path: "/guides/website-cost-ireland",
+    lastModified: "2026-12-07",
+    changeFrequency: "monthly",
+    priority: 0.8,
+  },
+  {
+    path: "/guides/club-website",
+    lastModified: "2026-12-07",
+    changeFrequency: "monthly",
+    priority: 0.8,
+  },
+  {
     path: "/about",
     lastModified: "2026-12-06",
     changeFrequency: "yearly",

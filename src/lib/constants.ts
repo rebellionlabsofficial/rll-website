@@ -17,7 +17,7 @@ export const SITE = {
   // Home page <title>. Other pages use "<page title> | Rebel Lion Labs".
   title: "Rebel Lion Labs | Web Design and AI Set-up in Cork, Ireland",
   description:
-    "Rebel Lion Labs is a studio in Cork building websites for businesses and clubs all over Ireland, and setting up ChatGPT, Claude or Copilot for teams. Free first chat.",
+    "Rebel Lion Labs is a Cork studio building websites for businesses and clubs all over Ireland, and setting up ChatGPT, Claude or Copilot for teams. Free first chat.",
   url: "https://rebellionlabs.app",
   // Forwarded to our Gmail inbox by Cloudflare Email Routing.
   email: "levent@rebellionlabs.app",

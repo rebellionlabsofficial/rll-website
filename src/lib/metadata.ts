@@ -17,6 +17,8 @@ interface PageMetadataOptions {
   absolute?: boolean;
   description: string;
   path: string;
+  /** For articles: Open Graph type "article" with these ISO dates. */
+  article?: { published: string; modified: string };
 }
 
 // Next.js merges metadata shallowly, so a page that sets `openGraph` replaces
@@ -27,6 +29,7 @@ export function pageMetadata({
   absolute = false,
   description,
   path,
+  article,
 }: PageMetadataOptions): Metadata {
   const fullTitle = title
     ? absolute
@@ -44,8 +47,15 @@ export function pageMetadata({
       url: path,
       siteName: SITE.name,
       locale: "en_IE",
-      type: "website",
       images: [SHARE_IMAGE],
+      ...(article
+        ? {
+            type: "article" as const,
+            publishedTime: article.published,
+            modifiedTime: article.modified,
+            authors: [`${SITE.url}/about`],
+          }
+        : { type: "website" as const }),
     },
     twitter: {
       card: "summary_large_image",

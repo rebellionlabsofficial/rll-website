@@ -18,6 +18,7 @@ const SERVICE_LINKS = [
   { label: "Web design in Cork", href: "/web-design-cork" },
   { label: "Club websites", href: "/clubs" },
   { label: "AI set-up", href: "/services/ai" },
+  { label: "Guides", href: "/guides" },
 ];
 
 const linkClass = "text-sm text-white/65 transition-colors hover:text-white";

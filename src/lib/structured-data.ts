@@ -1,4 +1,5 @@
 import type {
+  Article,
   BreadcrumbList,
   FAQPage,
   MobileApplication,
@@ -10,6 +11,7 @@ import type {
   WebSite,
 } from "schema-dts";
 import { FOUNDER, PADLR, SERVICES, SITE } from "@/lib/constants";
+import type { Guide } from "@/lib/guides";
 import type { Faq, ServicePage } from "@/lib/service-pages";
 
 // Schema.org data for search engines, typed with schema-dts so a misspelt or
@@ -152,6 +154,30 @@ export function faqPage(faqs: readonly Faq[], path: string): FAQPage {
       name: faq.question,
       acceptedAnswer: { "@type": "Answer", text: faq.answer },
     })),
+  };
+}
+
+/** A guide, credited to the founder and published by the studio. */
+export function articleNode(guide: Guide): Article {
+  const url = `${SITE.url}${guide.path}`;
+  return {
+    "@type": "Article",
+    "@id": `${url}#article`,
+    headline: guide.headline,
+    description: guide.metaDescription,
+    url,
+    mainEntityOfPage: url,
+    image: `${SITE.url}/og-image.png`,
+    inLanguage: "en-IE",
+    datePublished: guide.published,
+    dateModified: guide.updated,
+    author: {
+      "@type": "Person",
+      "@id": FOUNDER_ID,
+      name: FOUNDER.name,
+      url: `${SITE.url}/about`,
+    },
+    publisher,
   };
 }
 

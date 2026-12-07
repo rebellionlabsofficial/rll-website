@@ -9,7 +9,7 @@ import { breadcrumbs } from "@/lib/structured-data";
 export const metadata = pageMetadata({
   title: "Contact: Book a Free Chat",
   description:
-    "Get in touch with Rebel Lion Labs in Cork about a website for your business or club, or AI set-up for your team. The first chat is free and there's no obligation.",
+    "Contact Rebel Lion Labs in Cork about a website for your business or club, or AI set-up for your team. The first chat is free, with no obligation.",
   path: "/contact",
 });
 

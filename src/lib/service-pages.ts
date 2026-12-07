@@ -48,7 +48,7 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
     path: "/services/websites",
     metaTitle: "Small Business Web Design in Ireland from €995 | RL Labs",
     metaDescription:
-      "Business websites of up to six pages for €995, built for phones and Google, with care at €49 a month with every website, a written quote and a site you own. Free first chat.",
+      "Business websites of up to six pages for €995, built for phones and Google. Care is €49 a month, you get a written quote and you own the site. Free first chat.",
     heading: ["Web design for small businesses", "all over Ireland."],
     intro:
       "We're based in Cork and build websites for local businesses all over Ireland: trades, accountants, engineers, restaurants and any other small business. You get a fast site of up to six pages that works on phones, shows up properly on Google and makes it easy for customers to get in touch. Care at €49 a month comes with every website, so it stays online and up to date.",
@@ -61,6 +61,10 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
         paragraphs: [
           "Every website comes with care at €49 a month. It isn't optional, because a website that isn't looked after goes stale, and we'd rather yours didn't.",
         ],
+        link: {
+          href: "/guides/website-cost-ireland",
+          label: "What a website costs in Ireland",
+        },
         bullets: [
           "Hosting",
           "Domain renewal",
@@ -183,7 +187,7 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
     path: "/services/ai",
     metaTitle: "AI Set-up for Teams in Ireland: ChatGPT, Claude, Copilot | RL Labs",
     metaDescription:
-      "We set up ChatGPT Business, Claude Team or Microsoft Copilot for your team, write your AI use policy and run a 90-minute live training session online. €1,950, done remotely.",
+      "We set up ChatGPT Business, Claude Team or Microsoft Copilot for your team, write your AI use policy and train everyone in a live online session. €1,950, remote.",
     heading: ["AI set-up for your team,", "done remotely."],
     intro:
       "We set up AI tools for teams all over Ireland. We choose and set up ChatGPT Business or Claude Team (or Microsoft Copilot, if you already have Microsoft 365), connect it to your files and email where that makes sense, write your AI use policy, and train your team in one live 90-minute session online, in the evening.",
@@ -254,7 +258,7 @@ export const CORK_PAGE: ServicePage = {
   path: "/web-design-cork",
   metaTitle: "Web Design Cork: Business Websites from €995 | RL Labs",
   metaDescription:
-    "Web design in Cork by Rebel Lion Labs, a Cork studio. Fast websites for Cork businesses and clubs: €995 set-up, care €49 a month, a written quote and a free first chat.",
+    "Web design in Cork from a Cork studio. Fast websites for Cork businesses and clubs: €995 set-up, care €49 a month, a written quote and a free first chat.",
   eyebrow: "Web design in Cork",
   heading: ["Web design in Cork,", "from a Cork studio."],
   intro:
@@ -270,6 +274,10 @@ export const CORK_PAGE: ServicePage = {
         "You can sit down with us and talk it through, instead of filling in a form for an agency you'll never meet. Levent, our founder, builds your site and looks after it, so you always know who to call.",
         "We know the Cork market, and we set your site up for the way Cork customers search: your town in the page titles, your Google Business Profile set up for your service area, and pages that load fast on a phone.",
       ],
+      link: {
+        href: "/guides/website-cost-ireland",
+        label: "What a website costs in Ireland",
+      },
     },
     {
       heading: "Where we work in County Cork",
