@@ -24,7 +24,13 @@ export const metadata = pageMetadata({
 const POINTS = [
   "The first 3 clubs on the €395 club website pay no set-up fee",
   "Works with the systems your club already uses",
-  "€49 a month, so it doesn't go stale when volunteers move on",
+  "Sponsors page, fixtures links and club news, built for phones",
+];
+
+const GLANCE = [
+  { label: "Club website", price: "€395", unit: "set-up" },
+  { label: "Golf club website", price: "€1,250", unit: "set-up" },
+  { label: "Care, every site", price: "€49", unit: "a month" },
 ];
 
 const SYSTEMS = [
@@ -62,7 +68,8 @@ const FEATURES = [
   {
     icon: "award",
     title: "A sponsors page",
-    description: "Give the people who back your club a proper place on the site.",
+    description:
+      "Give the people who back your club a proper place on the site.",
   },
   {
     icon: "calendar-check",
@@ -100,36 +107,64 @@ export default function ClubsPage() {
           aria-hidden="true"
           className="bg-grid mask-radial absolute inset-0 -z-10"
         />
-        <div className="container-page">
-          <Eyebrow className="rise">Club websites</Eyebrow>
-          <h1 className="rise rise-d1 display mt-7 max-w-4xl text-[clamp(2.75rem,6vw,5rem)]">
-            {page.heading[0]}{" "}
-            <span className="accent text-lion">{page.heading[1]}</span>
-          </h1>
-          <p className="rise rise-d2 mt-8 max-w-2xl text-lg leading-relaxed text-ink-soft sm:text-xl">
-            {page.intro}
-          </p>
-          <ul className="rise rise-d2 mt-8 space-y-3">
-            {POINTS.map((point) => (
-              <li
-                key={point}
-                className="flex items-center gap-3 text-[15px] text-ink-soft"
-              >
-                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-lion-tint text-lion">
-                  <Icon name="check" className="h-3.5 w-3.5" />
-                </span>
-                {point}
-              </li>
-            ))}
-          </ul>
-          <div className="rise rise-d3 mt-10 flex flex-wrap gap-3">
-            <ButtonLink href="/contact" size="lg">
-              {service.ask}
-            </ButtonLink>
-            <ButtonLink href="#prices" variant="secondary" size="lg">
-              See the prices
-            </ButtonLink>
+        <div className="container-page grid items-center gap-14 lg:grid-cols-12 lg:gap-10">
+          <div className="lg:col-span-7">
+            <Eyebrow className="rise">Club websites</Eyebrow>
+            <h1 className="rise rise-d1 display mt-7 max-w-4xl text-[clamp(2.75rem,6vw,5rem)]">
+              {page.heading[0]}{" "}
+              <span className="accent text-lion">{page.heading[1]}</span>
+            </h1>
+            <p className="rise rise-d2 mt-8 max-w-2xl text-lg leading-relaxed text-ink-soft sm:text-xl">
+              {page.intro}
+            </p>
+            <ul className="rise rise-d2 mt-8 space-y-3">
+              {POINTS.map((point) => (
+                <li
+                  key={point}
+                  className="flex items-center gap-3 text-[15px] text-ink-soft"
+                >
+                  <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-lion-tint text-lion">
+                    <Icon name="check" className="h-3.5 w-3.5" />
+                  </span>
+                  {point}
+                </li>
+              ))}
+            </ul>
+            <div className="rise rise-d3 mt-10 flex flex-wrap gap-3">
+              <ButtonLink href="/contact" size="lg">
+                {service.ask}
+              </ButtonLink>
+              <ButtonLink href="#prices" variant="secondary" size="lg">
+                See the prices
+              </ButtonLink>
+            </div>
           </div>
+          <aside
+            aria-label="Club website prices at a glance"
+            className="rise rise-d3 rounded-[2rem] border border-line bg-white p-8 shadow-card sm:p-10 lg:col-span-5"
+          >
+            <p className="eyebrow text-ink-muted">At a glance</p>
+            <dl className="mt-6 divide-y divide-line">
+              {GLANCE.map((row) => (
+                <div
+                  key={row.label}
+                  className="flex items-baseline justify-between gap-6 py-4"
+                >
+                  <dt className="text-ink-soft">{row.label}</dt>
+                  <dd className="text-right font-semibold text-ink">
+                    <span className="text-lion">{row.price}</span>{" "}
+                    <span className="text-sm font-normal text-ink-muted">
+                      {row.unit}
+                    </span>
+                  </dd>
+                </div>
+              ))}
+            </dl>
+            <p className="mt-6 text-sm leading-relaxed text-ink-muted">
+              Care covers hosting, domain renewal, security updates, backups and
+              up to 30 minutes of changes a month. No VAT is added.
+            </p>
+          </aside>
         </div>
       </section>
 
@@ -202,8 +237,8 @@ export default function ClubsPage() {
             <p className="mt-4 text-lg leading-relaxed text-white/70">
               Hosting, domain renewal, security updates, backups and up to 30
               minutes of changes a month. Levent, our founder, looks after it
-              personally, so it doesn&apos;t depend on one volunteer. Clubs can pay yearly:
-              €{CARE.yearlyPrice}.
+              personally, so it doesn&apos;t depend on one volunteer. Clubs can
+              pay yearly: €{CARE.yearlyPrice}.
             </p>
           </div>
         </div>
@@ -278,11 +313,6 @@ export default function ClubsPage() {
               </h2>
               <p className="mt-4 leading-relaxed text-ink-soft">
                 {PRICE_NOTE} {VAT_NOTE}
-              </p>
-              <h3 className="eyebrow mt-8 text-ink-muted">Golf clubs</h3>
-              <p className="mt-3 leading-relaxed text-ink-soft">
-                Course, visitor and green-fee pages, plus your tee-booking
-                link.
               </p>
             </div>
             <div className="lg:col-span-6 lg:col-start-7">
