@@ -157,6 +157,9 @@ export function faqPage(faqs: readonly Faq[], path: string): FAQPage {
   };
 }
 
+/** Google wants a full datetime with a time zone; guides store a plain date. */
+const isoDateTime = (date: string) => `${date}T09:00:00+00:00`;
+
 /** A guide, credited to the founder and published by the studio. */
 export function articleNode(guide: Guide): Article {
   const url = `${SITE.url}${guide.path}`;
@@ -169,8 +172,8 @@ export function articleNode(guide: Guide): Article {
     mainEntityOfPage: url,
     image: `${SITE.url}/og-image.png`,
     inLanguage: "en-IE",
-    datePublished: guide.published,
-    dateModified: guide.updated,
+    datePublished: isoDateTime(guide.published),
+    dateModified: isoDateTime(guide.updated),
     author: {
       "@type": "Person",
       "@id": FOUNDER_ID,
