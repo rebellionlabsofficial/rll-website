@@ -9,7 +9,7 @@ import { breadcrumbs } from "@/lib/structured-data";
 export const metadata = pageMetadata({
   title: "Work: PADLR., Websites and AI Projects",
   description:
-    "Projects by Rebel Lion Labs: PADLR., our own padel app, a website for a local business, and ChatGPT set-ups for Your Best Life and All About Cork.",
+    "Projects by Rebel Lion Labs: PADLR., our own padel app, the ML Electrical website, and ChatGPT set-ups for Your Best Life and All About Cork.",
   path: "/work",
 });
 
@@ -29,8 +29,9 @@ export default function WorkPage() {
             What we&apos;ve <span className="accent text-lion">built.</span>
           </h1>
           <p className="rise rise-d2 mt-8 max-w-2xl text-lg leading-relaxed text-ink-soft sm:text-xl">
-            PADLR., our own iPhone app, a website for a local business, and AI
-            set-ups for teams in Cork. New projects are added as they launch.
+            PADLR., our own iPhone app, the website for ML Electrical, a Cork
+            electrician, and AI set-ups for teams in Cork. New projects are
+            added as they launch.
           </p>
         </div>
       </section>

@@ -281,6 +281,14 @@ export const PROJECTS: readonly Project[] = [
     app: APP_STORE_URL,
   },
   {
+    slug: "mike-lynch-electrical",
+    name: "ML Electrical",
+    kinds: ["Website"],
+    summary:
+      "A new website for ML Electrical, a registered electrical contractor in Cork: services for homes and businesses, the areas they cover, their Facebook reviews, their latest jobs from Instagram and a quote form.",
+    url: "https://mlelectrical.ie",
+  },
+  {
     slug: "your-best-life",
     name: "Your Best Life",
     kinds: ["AI"],
@@ -295,14 +303,6 @@ export const PROJECTS: readonly Project[] = [
     summary:
       "Set up ChatGPT for All About Cork, the Cork lifestyle and news site, to help with ideas for events, planning them out and expanding on new business ideas.",
     url: "https://allaboutcork.ie",
-  },
-  {
-    slug: "mike-lynch-electrical",
-    name: "Mike Lynch Electrical",
-    kinds: ["Website"],
-    summary:
-      "A new website for an electrical business, so customers can see what they do and get in touch.",
-    url: null,
   },
   {
     slug: "rebel-lion-labs",

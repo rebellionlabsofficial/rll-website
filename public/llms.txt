@@ -18,7 +18,7 @@
 
 ## Work
 - [PADLR. case study](https://rebellionlabs.app/work/padlr): our own padel app for iPhone and its website, playpadlr.app
-- [All projects](https://rebellionlabs.app/work): PADLR., a website for a local business, and AI set-ups for Your Best Life and All About Cork
+- [All projects](https://rebellionlabs.app/work): PADLR., the website for ML Electrical (https://mlelectrical.ie), a Cork electrician, and AI set-ups for Your Best Life and All About Cork
 
 ## Guides
 - [How much does a website cost in Ireland? (2027)](https://rebellionlabs.app/guides/website-cost-ireland): DIY builders, freelancers and agencies compared, running costs, VAT, from prices checked in December 2026
