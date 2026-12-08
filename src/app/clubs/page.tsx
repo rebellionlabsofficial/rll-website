@@ -364,7 +364,7 @@ export default function ClubsPage() {
 
       <CtaBand
         title="Talk to us before your next committee meeting."
-        lead="The first chat is free, and you'll get a straight answer on whether we can help. We work with clubs all over Ireland."
+        lead="The first chat is free, and you'll get a straight answer on whether we can help. Not sure what needs fixing? Ask for a free check of your club's current website."
         logo
       >
         <ButtonLink href="/contact?topic=clubs" variant="light" size="lg">

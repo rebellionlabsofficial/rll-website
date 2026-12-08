@@ -206,17 +206,26 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
         ],
       },
       {
-        heading: "What we found on Cork golf club websites",
+        heading: "What goes wrong on golf club websites",
         paragraphs: [
-          "In December 2026 we looked at the websites of seven golf clubs around Cork. Four had a problem a visitor would notice:",
+          "In December 2026 we looked at the websites of seven golf clubs around Cork. Four had a problem a visitor would notice. The usual suspects:",
         ],
         bullets: [
-          "A security certificate that had run out months earlier, so Chrome warned visitors away",
-          "A “tee times” link that led to a page-not-found message",
-          "Members' results pages that no longer existed",
-          "The address without “www” showing a server error",
-          "Last year's news on the homepage, and a slow load on phones",
+          "Security warnings in the browser, from a certificate nobody renewed",
+          "Booking and results links that lead to a page-not-found message",
+          "Old news on the homepage, so the club looks quieter than it is",
+          "Slow pages on phones, where most visitors look you up",
         ],
+      },
+      {
+        heading: "Not sure what needs fixing?",
+        paragraphs: [
+          "Send us your club's web address and we'll check it for security warnings, broken links, out-of-date pages and speed on phones, then reply with what we find. It's free, with no obligation, and the fixes are yours to make however you like.",
+        ],
+        link: {
+          href: "/contact?topic=golf",
+          label: "Ask for a free website check",
+        },
       },
       {
         heading: "Your tee booking stays",
