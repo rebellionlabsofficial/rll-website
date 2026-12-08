@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 import Link from "next/link";
 import Icon from "@/components/Icon";
 import { SITE } from "@/lib/constants";
@@ -9,10 +9,37 @@ import { SITE } from "@/lib/constants";
 const WORK_TYPES = [
   "A website",
   "A club website",
+  "A golf club website",
   "AI for my business",
   "PADLR.",
   "Something else",
 ] as const;
+
+type WorkType = (typeof WORK_TYPES)[number];
+
+// Service pages link to /contact?topic=<service id>, so the form opens on the
+// right type of work, with a prompt to match.
+const TOPICS: Record<string, { type: WorkType; prompt: string }> = {
+  websites: {
+    type: "A website",
+    prompt: "What does your business do, and what would you like help with?",
+  },
+  clubs: {
+    type: "A club website",
+    prompt:
+      "Which club are you with, and what would you like the website to do?",
+  },
+  golf: {
+    type: "A golf club website",
+    prompt:
+      "Which golf club are you with, and what would you like the website to do?",
+  },
+  ai: {
+    type: "AI for my business",
+    prompt:
+      "What does your team do, and which AI tools do you use now, if any?",
+  },
+};
 
 type Status = "idle" | "submitting" | "success" | "error";
 
@@ -33,6 +60,17 @@ export default function ContactForm({
   compact = false,
 }: ContactFormProps) {
   const [status, setStatus] = useState<Status>("idle");
+  const topicRef = useRef<HTMLSelectElement>(null);
+  const messageRef = useRef<HTMLTextAreaElement>(null);
+
+  // The page is static, so the query string is read in the browser.
+  useEffect(() => {
+    const key = new URLSearchParams(window.location.search).get("topic");
+    const topic = key ? TOPICS[key] : undefined;
+    if (!topic || !topicRef.current || !messageRef.current) return;
+    topicRef.current.value = topic.type;
+    messageRef.current.placeholder = topic.prompt;
+  }, [status]);
   const card = `rounded-3xl border border-line bg-white shadow-card ${
     compact ? "p-6 sm:p-8" : "p-6 sm:p-10"
   }`;
@@ -151,6 +189,7 @@ export default function ContactForm({
           </label>
           <div className="relative">
             <select
+              ref={topicRef}
               id="topic"
               name="topic"
               defaultValue={WORK_TYPES[0]}
@@ -175,6 +214,7 @@ export default function ContactForm({
           Tell us about the work
         </label>
         <textarea
+          ref={messageRef}
           id="message"
           name="message"
           rows={compact ? 4 : 6}

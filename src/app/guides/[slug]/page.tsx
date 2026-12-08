@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import ButtonLink from "@/components/ButtonLink";
 import CtaBand from "@/components/CtaBand";
 import Eyebrow from "@/components/Eyebrow";
+import Faqs from "@/components/Faqs";
 import Icon from "@/components/Icon";
 import JsonLd from "@/components/JsonLd";
 import { FOUNDER } from "@/lib/constants";
@@ -116,17 +117,8 @@ export default async function GuidePage({ params }: Props) {
 
             <section>
               <h2 className="heading text-2xl sm:text-3xl">Questions</h2>
-              <div className="mt-6 divide-y divide-line border-y border-line">
-                {guide.faqs.map((faq) => (
-                  <div key={faq.question} className="py-6">
-                    <h3 className="text-lg font-semibold tracking-tight text-ink">
-                      {faq.question}
-                    </h3>
-                    <p className="mt-2 leading-relaxed text-ink-soft">
-                      {faq.answer}
-                    </p>
-                  </div>
-                ))}
+              <div className="mt-6">
+                <Faqs faqs={guide.faqs} />
               </div>
             </section>
 

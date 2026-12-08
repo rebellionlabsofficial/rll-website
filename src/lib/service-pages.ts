@@ -1,5 +1,5 @@
-// Content for the focused service pages: /services/<id> for most, and /clubs
-// for club websites (which has its own page). Each page's Q&As feed both the
+// Content for the focused service pages: /services/<id> for most, /clubs for
+// club websites (which has its own page) and /golf-clubs for golf clubs. Each page's Q&As feed both the
 // visible page and the FAQPage structured data, so the two can't drift apart.
 
 import { SERVICES } from "@/lib/constants";
@@ -89,7 +89,7 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
       {
         heading: "Based in Cork",
         paragraphs: [
-          "We're a Cork studio, so if your business is in Cork city or county we can meet you in person. Everywhere else in Ireland, we work over video calls.",
+          "We're a Cork studio, and we work with businesses all over Ireland by phone and video call.",
         ],
         link: { href: "/web-design-cork", label: "Web design in Cork" },
       },
@@ -134,12 +134,12 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
   {
     id: "clubs",
     path: "/clubs",
-    metaTitle: "Club Websites in Cork and Ireland: GAA, Rugby, Golf | RL Labs",
+    metaTitle: "Club Websites in Cork and Ireland: GAA, Rugby, Soccer | RL Labs",
     metaDescription:
-      "Club websites from €395 that work with Foireann, Clubforce, ClubZap, Sportlomo and tee booking, looked after for €49 a month. Our first club pays no set-up fee.",
+      "Club websites for €395 that work with Foireann, Clubforce, ClubZap and Sportlomo, looked after for €49 a month. Our first club pays no set-up fee.",
     heading: ["A club website that", "stays alive."],
     intro:
-      "We build websites for GAA, rugby, soccer and other clubs, and for golf clubs. They work with what your club already uses, and for €49 a month we look after them, so they don't go stale when a volunteer moves on.",
+      "We build websites for GAA, rugby, soccer and similar sports clubs. They work with what your club already uses, and for €49 a month we look after them, so they don't go stale when a volunteer moves on.",
     serviceName: "Club website design and care",
     serviceType: "Web design for sports clubs",
     pricesHeading: "Club website prices",
@@ -153,7 +153,7 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
       {
         question: "How much does a club website cost?",
         answer:
-          "A club website is €395 to set up, and a golf club website is €1,250. Every website has care at €49 a month, and clubs can pay it yearly for €588. We're not registered for VAT, so no VAT is added.",
+          "A club website is €395 to set up. Every website has care at €49 a month, and clubs can pay it yearly for €588. We're not registered for VAT, so no VAT is added.",
       },
       {
         question: "What does the €49 a month cover?",
@@ -166,14 +166,106 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
           "Nothing breaks. The site doesn't depend on one volunteer, because we look after the hosting, the domain renewal, the security updates and the backups. A new PRO or secretary just sends us the news, results and photos, and we post them as part of your 30 minutes of changes a month.",
       },
       {
-        question: "What does the golf club package include?",
-        answer:
-          "A golf club website is €1,250 to set up. It includes course, visitor and green-fee pages, plus your tee-booking link, such as BRS Golf or another provider.",
-      },
-      {
         question: "What does being our first club involve?",
         answer:
-          "Our first club pays no set-up fee for the €395 club website, in return for being our case study. It's one club only, and the golf club website isn't part of the offer. We'll agree exactly what that involves in your written quote, before any work starts. Care is still €49 a month.",
+          "Our first club pays no set-up fee for the €395 club website, in return for being our case study. It's one club only. We'll agree exactly what that involves in your written quote, before any work starts. Care is still €49 a month.",
+      },
+      {
+        question: "Can a sponsor pay for the website?",
+        answer:
+          "Yes. If a sponsor covers it, we'll add a “Website supported by…” credit.",
+      },
+    ],
+  },
+  {
+    id: "golf",
+    path: "/golf-clubs",
+    metaTitle: "Golf Club Websites in Ireland, Looked After | RL Labs",
+    metaDescription:
+      "Golf club websites that sell green fees, societies and memberships, work with BRS Golf or MasterScoreboard, and are looked after for €49 a month. €1,250 set-up.",
+    eyebrow: "Golf club websites",
+    heading: ["A golf club website that's", "looked after."],
+    intro:
+      "We build golf club websites that make green fees, societies and booking easy to find on a phone, and that work with the tee-booking system you already use. For €49 a month we look after them, so broken links, expired certificates and last season's news don't creep in.",
+    serviceName: "Golf club website design and care",
+    serviceType: "Web design for golf clubs",
+    pricesHeading: "Golf club website prices",
+    sections: [
+      {
+        heading: "What a golf club website needs",
+        paragraphs: [
+          "Most visitors look you up on their phone before they book. They want the green fees, the course and the booking button, quickly. Members want competitions, results and news in one place.",
+        ],
+        bullets: [
+          "Course pages, with your photos and a guide to the layout",
+          "Visitor and green-fee pages, with a clear booking button",
+          "Society and group outing pages, so organisers know what to expect and how to book",
+          "Membership pages for people thinking of joining",
+          "Competition and results links, to wherever your club keeps them",
+          "A sponsors page for the people who back the club",
+        ],
+      },
+      {
+        heading: "What we found on Cork golf club websites",
+        paragraphs: [
+          "In December 2026 we looked at the websites of seven golf clubs around Cork. Four had a problem a visitor would notice:",
+        ],
+        bullets: [
+          "A security certificate that had run out months earlier, so Chrome warned visitors away",
+          "A “tee times” link that led to a page-not-found message",
+          "Members' results pages that no longer existed",
+          "The address without “www” showing a server error",
+          "Last year's news on the homepage, and a slow load on phones",
+        ],
+      },
+      {
+        heading: "Your tee booking stays",
+        paragraphs: [
+          "We don't replace BRS Golf, MasterScoreboard or whichever system your club uses for tee times, handicaps and results. We link to it from the right places, so visitors and members get to the booking page in one tap.",
+        ],
+      },
+      {
+        heading: "Looked after, every month",
+        paragraphs: [
+          "Each of those is a quick fix. They stay because the website is nobody's main job: a security certificate expires, a link stops working, the homepage still talks about last season.",
+          "Care at €49 a month stops that. We look after the hosting, domain renewal, security updates and backups. The office just sends us news, results and photos, and we post them as part of your 30 minutes of changes a month. When the committee changes, nothing breaks.",
+        ],
+      },
+    ],
+    proof: {
+      heading: "Recent work",
+      slugs: ["mike-lynch-electrical", "padlr"],
+    },
+    faqs: [
+      {
+        question: "How much does a golf club website cost?",
+        answer:
+          "A golf club website is €1,250 to set up. Care is €49 a month, or €588 a year. We're not registered for VAT, so no VAT is added. Anything unusual gets a written quote before any work starts.",
+      },
+      {
+        question: "Why does a golf club website cost more than other club websites?",
+        answer:
+          "Because it's a bigger site doing a different job. A GAA or rugby club site is mainly news, fixtures links and sponsors for members. A golf club site also sells green fees, society outings and memberships to visitors, so it has course, visitor, green-fee, society and membership pages, built around your tee booking.",
+      },
+      {
+        question: "Do you replace BRS Golf or MasterScoreboard?",
+        answer:
+          "No. Your tee-booking system carries on doing what it does. Your website is the front door that visitors and members find on Google, and it links them to the booking page.",
+      },
+      {
+        question: "What does the €49 a month cover?",
+        answer:
+          "Hosting, domain renewal, security updates, backups and up to 30 minutes of changes a month. Levent, our founder, looks after it personally. Care runs month to month, with no minimum term. If you leave, we hand everything over: your domain and content are always in the club's name.",
+      },
+      {
+        question: "What happens when our committee or secretary changes?",
+        answer:
+          "Nothing breaks. The site doesn't depend on one person, because we look after the hosting, the domain renewal, the security updates and the backups. Whoever is in the office just sends us the news, results and photos, and we post them.",
+      },
+      {
+        question: "How long does it take?",
+        answer:
+          "Usually a few weeks. The biggest factor is how quickly we get your wording and photos. You'll get a launch date in your written plan before any work starts.",
       },
       {
         question: "Can a sponsor pay for the website?",
@@ -262,7 +354,7 @@ export const CORK_PAGE: ServicePage = {
   eyebrow: "Web design in Cork",
   heading: ["Web design in Cork,", "from a Cork studio."],
   intro:
-    "Rebel Lion Labs is a web design studio based in Cork. We build websites for Cork businesses, from trades and accountants to engineers and restaurants, and for clubs around the county. A business website is €995 to set up, and care is €49 a month. The first chat is free, by phone or over a coffee in Cork.",
+    "Rebel Lion Labs is a web design studio based in Cork. We build websites for Cork businesses, from trades and accountants to engineers and restaurants, and for clubs around the county. A business website is €995 to set up, and care is €49 a month. The first chat is free, by phone or video call.",
   questionsHeading: "Questions about web design in Cork",
   serviceName: "Web design in Cork",
   serviceType: "Web design",
@@ -271,7 +363,7 @@ export const CORK_PAGE: ServicePage = {
     {
       heading: "Why use a web designer in Cork",
       paragraphs: [
-        "You can sit down with us and talk it through, instead of filling in a form for an agency you'll never meet. Levent, our founder, builds your site and looks after it, so you always know who to call.",
+        "You talk to the person who builds your site, not a form for an agency you'll never speak to. Levent, our founder, builds your site and looks after it, so you always know who to call.",
         "We know the Cork market, and we set your site up for the way Cork customers search: your town in the page titles, your Google Business Profile set up for your service area, and pages that load fast on a phone.",
       ],
       link: {
@@ -302,7 +394,7 @@ export const CORK_PAGE: ServicePage = {
     {
       heading: "Club websites in Cork",
       paragraphs: [
-        "We also build websites for GAA, rugby, soccer and golf clubs. A club website is €395 to set up and works with Foireann, Clubforce, ClubZap, Sportlomo and tee booking.",
+        "We also build websites for GAA, rugby and soccer clubs, at €395 to set up, working with Foireann, Clubforce, ClubZap and Sportlomo. Golf clubs have their own, bigger package, with course, visitor and green-fee pages.",
       ],
       link: { href: "/clubs", label: "Club websites" },
     },
@@ -315,12 +407,12 @@ export const CORK_PAGE: ServicePage = {
     {
       question: "How much does a website cost in Cork?",
       answer:
-        "With us, a business website of up to six pages is €995 to set up, plus care at €49 a month for hosting, domain renewal, security updates, backups and up to 30 minutes of changes a month. Club websites are €395, and golf club websites €1,250. Prices across Ireland vary widely, from a few hundred euro for a template site to several thousand for a large custom build. We're not registered for VAT, so no VAT is added.",
+        "With us, a business website of up to six pages is €995 to set up, plus care at €49 a month for hosting, domain renewal, security updates, backups and up to 30 minutes of changes a month. Club websites for GAA, rugby and soccer clubs are €395. Golf club websites, which add course, visitor, green-fee and society pages, are €1,250. Prices across Ireland vary widely, from a few hundred euro for a template site to several thousand for a large custom build. We're not registered for VAT, so no VAT is added.",
     },
     {
       question: "Are you based in Cork?",
       answer:
-        "Yes. Rebel Lion Labs is based in Cork, and our founder, Levent Arslan, meets clients in person around Cork city and county. We work with businesses all over Ireland too, over video calls.",
+        "Yes. Rebel Lion Labs is based in Cork, and our founder, Levent Arslan, builds and looks after every site. We work with businesses all over Cork and Ireland by phone and video call.",
     },
     {
       question: "How long does it take to build a website?",

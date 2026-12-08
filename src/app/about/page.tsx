@@ -175,13 +175,12 @@ export default function AboutPage() {
             <h2 className="heading text-3xl sm:text-4xl">Why Cork</h2>
             <div className="mt-6 space-y-5 text-lg leading-relaxed text-ink-soft">
               <p>
-                We&apos;re based in Cork, and we&apos;d rather meet you over a
-                coffee than a sales call. We meet clients in person around Cork
-                city and county.
+                We&apos;re based in Cork, so we know the local market and how
+                people here search for a business or a club.
               </p>
               <p>
-                For businesses and clubs elsewhere in Ireland, everything works
-                well over video calls, from the first chat to training your
+                Wherever you are in Ireland, everything works well by phone and
+                video call, from the first chat to training your
                 team. AI set-up is done remotely.
               </p>
             </div>

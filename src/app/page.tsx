@@ -29,7 +29,7 @@ export default function Home() {
               eyebrow="What we do"
               title={
                 <>
-                  Three ways we can{" "}
+                  Four ways we can{" "}
                   <span className="accent text-lion">help.</span>
                 </>
               }

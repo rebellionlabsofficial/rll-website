@@ -2,6 +2,7 @@ import Link from "next/link";
 import ButtonLink from "@/components/ButtonLink";
 import CtaBand from "@/components/CtaBand";
 import Eyebrow from "@/components/Eyebrow";
+import Faqs from "@/components/Faqs";
 import Icon from "@/components/Icon";
 import JsonLd from "@/components/JsonLd";
 import ProcessSteps from "@/components/ProcessSteps";
@@ -22,7 +23,7 @@ import { breadcrumbs, faqPage, serviceNode } from "@/lib/structured-data";
 export const metadata = pageMetadata({
   title: "Prices: Business and Club Websites, and AI Set-up",
   description:
-    "Business websites €995, club websites €395 (golf clubs €1,250) and AI set-up for your team €1,950. Care at €49 a month comes with every website.",
+    "Business websites €995, club websites €395, golf club websites €1,250 and AI set-up for your team €1,950. Care at €49 a month comes with every website.",
   path: "/services",
 });
 
@@ -30,6 +31,7 @@ export const metadata = pageMetadata({
 const MORE_LABEL: Record<string, string> = {
   websites: "More about web design",
   clubs: "More about club websites",
+  golf: "More about golf club websites",
   ai: "More about AI set-up",
 };
 
@@ -74,7 +76,7 @@ const QUESTIONS = [
   {
     question: "Do you work outside Cork?",
     answer:
-      "Yes. We're based in Cork and work with businesses and clubs all over Ireland. We're happy to meet in person around Cork, and everything else works well over video calls. AI set-up is done remotely.",
+      "Yes. We're based in Cork and work with businesses and clubs all over Ireland, by phone and video call. AI set-up is done remotely.",
   },
 ];
 
@@ -176,7 +178,10 @@ export default function ServicesPage() {
                   <ButtonLink href={servicePage(service.id)?.path ?? "/services"}>
                     {MORE_LABEL[service.id]}
                   </ButtonLink>
-                  <ButtonLink href="/contact" variant="secondary">
+                  <ButtonLink
+                    href={`/contact?topic=${service.id}`}
+                    variant="secondary"
+                  >
                     {service.ask}
                   </ButtonLink>
                 </div>
@@ -253,18 +258,9 @@ export default function ServicesPage() {
               }
             />
           </div>
-          <dl className="reveal reveal-1 divide-y divide-line border-y border-line lg:col-span-8">
-            {QUESTIONS.map((item) => (
-              <div key={item.question} className="py-6">
-                <dt className="text-lg font-semibold tracking-tight text-ink">
-                  {item.question}
-                </dt>
-                <dd className="mt-2 max-w-2xl leading-relaxed text-ink-soft">
-                  {item.answer}
-                </dd>
-              </div>
-            ))}
-          </dl>
+          <div className="reveal reveal-1 lg:col-span-8">
+            <Faqs faqs={QUESTIONS} />
+          </div>
         </div>
       </section>
 

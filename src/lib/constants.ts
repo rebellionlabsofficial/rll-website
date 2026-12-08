@@ -101,7 +101,7 @@ export const SERVICES = [
     title: "Club websites",
     ask: "Ask about a club website",
     summary:
-      "A website for your GAA, rugby, soccer or other club that works with the tools you already use, and that someone keeps looking after.",
+      "A website for your GAA, rugby, soccer or similar sports club that works with the tools you already use, and that someone keeps looking after.",
     includes: [
       "Links to the systems your club already uses, such as Foireann, Clubforce, ClubZap and Sportlomo",
       "A sponsors page, fixtures and results links, and we post your news for you",
@@ -119,11 +119,38 @@ export const SERVICES = [
           "Our first club pays no set-up fee for the €395 club website, in return for being our case study. Care is still €49 a month.",
       },
       {
+        name: "Care",
+        price: CARE.price,
+        unit: "a month",
+        description: `${CARE.summary} Clubs can pay yearly: €${CARE.yearlyPrice}.`,
+      },
+    ],
+    price: 395,
+    priceLine: "€395 set-up (no set-up fee for our first club)",
+    extra:
+      "Care at €49 a month comes with every website. Anything unusual gets a written quote. Golf clubs have their own package.",
+  },
+  {
+    id: "golf",
+    icon: "flag",
+    title: "Golf club websites",
+    ask: "Ask about a golf club website",
+    summary:
+      "A bigger site for golf clubs: it sells green fees, society outings and memberships to visitors, works with your tee booking, and someone keeps looking after it.",
+    includes: [
+      "Course, visitor and green-fee pages, with your booking button where visitors look for it",
+      "Society and group outing, membership and competition pages",
+      "Your tee-booking system stays, such as BRS Golf or MasterScoreboard",
+      "A sponsors page, and we post your news, results and photos for you",
+      "Care at €49 a month comes with every website, so the domain, security and backups are looked after",
+    ],
+    packages: [
+      {
         name: "Golf club website",
         price: 1250,
         unit: "set-up",
         description:
-          "Course, visitor and green-fee pages, plus your tee-booking link.",
+          "Course, visitor, green-fee, society and membership pages, plus your tee-booking link.",
       },
       {
         name: "Care",
@@ -132,8 +159,8 @@ export const SERVICES = [
         description: `${CARE.summary} Clubs can pay yearly: €${CARE.yearlyPrice}.`,
       },
     ],
-    price: 395,
-    priceLine: "€395 set-up (no set-up fee for our first club), golf clubs €1,250",
+    price: 1250,
+    priceLine: "€1,250 set-up, then €49 a month for care",
     extra:
       "Care at €49 a month comes with every website. Anything unusual gets a written quote.",
   },
@@ -179,7 +206,7 @@ export const PROCESS = [
   {
     title: "Free chat",
     description:
-      "A 20-minute call or a coffee in Cork. You tell us what you need, and we tell you honestly whether we can help.",
+      "A 20-minute phone or video call. You tell us what you need, and we tell you honestly whether we can help.",
   },
   {
     title: "Written plan",
@@ -221,7 +248,7 @@ export const STRENGTHS = [
     icon: "map-pin",
     title: "Local",
     description:
-      "Based in Cork, happy to meet in person, and working with businesses and clubs all over Ireland.",
+      "Based in Cork, and working with businesses and clubs all over Ireland by phone and video call.",
   },
 ] as const;
 

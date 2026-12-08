@@ -3,11 +3,11 @@ import Icon from "@/components/Icon";
 import { SERVICES } from "@/lib/constants";
 import { servicePage } from "@/lib/service-pages";
 
-const STAGGER = ["", "reveal-1", "reveal-2"];
+const STAGGER = ["", "reveal-1", "reveal-2", "reveal-3"];
 
 export default function ServiceCards() {
   return (
-    <ul className="grid gap-5 md:grid-cols-3">
+    <ul className="grid gap-5 md:grid-cols-2 xl:grid-cols-4">
       {SERVICES.map((service, index) => (
         <li key={service.id} className={`reveal ${STAGGER[index]}`}>
           <Link

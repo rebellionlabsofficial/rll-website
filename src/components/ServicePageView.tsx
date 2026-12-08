@@ -1,6 +1,8 @@
+import type { ReactNode } from "react";
 import ButtonLink from "@/components/ButtonLink";
 import CtaBand from "@/components/CtaBand";
 import Eyebrow from "@/components/Eyebrow";
+import Faqs from "@/components/Faqs";
 import Icon from "@/components/Icon";
 import JsonLd from "@/components/JsonLd";
 import ProcessSteps from "@/components/ProcessSteps";
@@ -14,6 +16,7 @@ import { breadcrumbs, faqPage, serviceNode } from "@/lib/structured-data";
 const QUESTIONS_HEADING = {
   websites: "Questions about websites",
   clubs: "Questions about club websites",
+  golf: "Questions about golf club websites",
   ai: "Questions about AI",
 } as const;
 
@@ -21,11 +24,17 @@ interface ServicePageViewProps {
   page: ServicePage;
   /** Breadcrumb trail after Home, ending with this page. */
   trail: readonly [name: string, path: string][];
+  /** Optional picture beside the heading, such as a sample design. */
+  visual?: ReactNode;
 }
 
 // The layout shared by /services/<id> and the local landing pages such as
 // /web-design-cork. Club websites (/clubs) have their own layout.
-export default function ServicePageView({ page, trail }: ServicePageViewProps) {
+export default function ServicePageView({
+  page,
+  trail,
+  visual,
+}: ServicePageViewProps) {
   const service = SERVICES.find((s) => s.id === page.id)!;
   const path = page.path;
 
@@ -44,23 +53,32 @@ export default function ServicePageView({ page, trail }: ServicePageViewProps) {
           aria-hidden="true"
           className="bg-grid mask-radial absolute inset-0 -z-10"
         />
-        <div className="container-page">
-          <Eyebrow className="rise">{page.eyebrow ?? service.title}</Eyebrow>
-          <h1 className="rise rise-d1 display mt-7 max-w-4xl text-[clamp(2.75rem,6vw,5rem)]">
-            {page.heading[0]}{" "}
-            <span className="accent text-lion">{page.heading[1]}</span>
-          </h1>
-          <p className="rise rise-d2 mt-8 max-w-2xl text-lg leading-relaxed text-ink-soft sm:text-xl">
-            {page.intro}
-          </p>
-          <div className="rise rise-d3 mt-10 flex flex-wrap gap-3">
-            <ButtonLink href="/contact" size="lg">
-              {service.ask}
-            </ButtonLink>
-            <ButtonLink href="/services" variant="secondary" size="lg">
-              All services and prices
-            </ButtonLink>
+        <div
+          className={
+            visual
+              ? "container-page grid items-center gap-14 lg:grid-cols-12 lg:gap-10"
+              : "container-page"
+          }
+        >
+          <div className={visual ? "lg:col-span-7" : undefined}>
+            <Eyebrow className="rise">{page.eyebrow ?? service.title}</Eyebrow>
+            <h1 className="rise rise-d1 display mt-7 max-w-4xl text-[clamp(2.75rem,6vw,5rem)]">
+              {page.heading[0]}{" "}
+              <span className="accent text-lion">{page.heading[1]}</span>
+            </h1>
+            <p className="rise rise-d2 mt-8 max-w-2xl text-lg leading-relaxed text-ink-soft sm:text-xl">
+              {page.intro}
+            </p>
+            <div className="rise rise-d3 mt-10 flex flex-wrap gap-3">
+              <ButtonLink href={`/contact?topic=${page.id}`} size="lg">
+                {service.ask}
+              </ButtonLink>
+              <ButtonLink href="/services" variant="secondary" size="lg">
+                All services and prices
+              </ButtonLink>
+            </div>
           </div>
+          {visual && <div className="rise rise-d3 lg:col-span-5">{visual}</div>}
         </div>
       </section>
 
@@ -169,17 +187,8 @@ export default function ServicePageView({ page, trail }: ServicePageViewProps) {
               title={page.questionsHeading ?? QUESTIONS_HEADING[page.id]}
             />
           </div>
-          <div className="reveal reveal-1 divide-y divide-line border-y border-line lg:col-span-8">
-            {page.faqs.map((faq) => (
-              <div key={faq.question} className="py-6">
-                <h3 className="text-lg font-semibold tracking-tight text-ink">
-                  {faq.question}
-                </h3>
-                <p className="mt-2 max-w-2xl leading-relaxed text-ink-soft">
-                  {faq.answer}
-                </p>
-              </div>
-            ))}
+          <div className="reveal reveal-1 lg:col-span-8">
+            <Faqs faqs={page.faqs} />
           </div>
         </div>
       </section>
@@ -189,7 +198,11 @@ export default function ServicePageView({ page, trail }: ServicePageViewProps) {
         lead="The first chat is free, and you'll get a straight answer on whether we can help."
         logo
       >
-        <ButtonLink href="/contact" variant="light" size="lg">
+        <ButtonLink
+          href={`/contact?topic=${page.id}`}
+          variant="light"
+          size="lg"
+        >
           Send an enquiry
         </ButtonLink>
         <ButtonLink href="/services" variant="ghost-dark" size="lg">

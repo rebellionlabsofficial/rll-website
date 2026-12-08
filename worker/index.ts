@@ -13,6 +13,7 @@
 const WORK_TYPES = [
   "A website",
   "A club website",
+  "A golf club website",
   "AI for my business",
   "PADLR.",
   "Something else",

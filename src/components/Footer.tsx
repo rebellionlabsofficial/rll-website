@@ -17,6 +17,7 @@ const SERVICE_LINKS = [
   { label: "Web design", href: "/services/websites" },
   { label: "Web design in Cork", href: "/web-design-cork" },
   { label: "Club websites", href: "/clubs" },
+  { label: "Golf club websites", href: "/golf-clubs" },
   { label: "AI set-up", href: "/services/ai" },
   { label: "Guides", href: "/guides" },
 ];

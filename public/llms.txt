@@ -1,9 +1,9 @@
 # Rebel Lion Labs
 
-> Rebel Lion Labs (RL Labs) is a small studio based in Cork, Ireland, founded by Levent Arslan, an IT manager with a background in tech and cybersecurity. We work with businesses and clubs all over Ireland. We build business websites (€995 set-up, up to six pages), club websites (€395 set-up, golf clubs €1,250, our first club pays no set-up fee for the €395 club website) and set up AI for teams (€1,950 set-up, done remotely). Care at €49 a month comes with every website: hosting, domain renewal, security updates, backups and up to 30 minutes of changes a month. We are not registered for VAT, so no VAT is added. Your ChatGPT, Claude or Copilot subscriptions are paid to the provider. Anything unusual gets a written quote.
+> Rebel Lion Labs (RL Labs) is a small studio based in Cork, Ireland, founded by Levent Arslan, an IT manager with a background in tech and cybersecurity. We work with businesses and clubs all over Ireland. We build business websites (€995 set-up, up to six pages), club websites for GAA, rugby and soccer clubs (€395 set-up, our first club pays no set-up fee), golf club websites (€1,250 set-up, with course, visitor, green-fee and society pages) and set up AI for teams (€1,950 set-up, done remotely). Care at €49 a month comes with every website: hosting, domain renewal, security updates, backups and up to 30 minutes of changes a month. We are not registered for VAT, so no VAT is added. Your ChatGPT, Claude or Copilot subscriptions are paid to the provider. Anything unusual gets a written quote.
 
 ## Key facts
-- Based in Cork, Ireland. Meets clients in person in Cork city and county; works with the rest of Ireland over video calls.
+- Based in Cork, Ireland. Works with businesses and clubs all over Ireland by phone and video call.
 - Business website: €995 set-up, up to six pages. Club website: €395 set-up. Golf club website: €1,250 set-up. Care: €49 a month (clubs can pay €588 a year). AI set-up for a team: €1,950.
 - Every website includes care: hosting, domain renewal, security updates, backups and up to 30 minutes of changes a month. Month to month, no minimum term. The client owns the domain and content.
 - Contact: levent@rebellionlabs.app or https://rebellionlabs.app/contact. The first chat is free.
@@ -11,7 +11,8 @@
 ## Services
 - [Web design in Cork](https://rebellionlabs.app/web-design-cork): websites for Cork businesses and clubs from a Cork studio, local Google set-up, areas covered in County Cork
 - [Web design for small businesses](https://rebellionlabs.app/services/websites): business websites of up to six pages, care, redesigns, ownership
-- [Club websites](https://rebellionlabs.app/clubs): websites for GAA, rugby, soccer and golf clubs that work with Foireann, Clubforce, ClubZap, Sportlomo and tee booking, looked after for €49 a month
+- [Club websites](https://rebellionlabs.app/clubs): websites for GAA, rugby and soccer clubs that work with Foireann, Clubforce, ClubZap and Sportlomo, looked after for €49 a month
+- [Golf club websites](https://rebellionlabs.app/golf-clubs): course, visitor, green-fee, society and membership pages that work with BRS Golf or MasterScoreboard, looked after for €49 a month
 - [AI set-up for your team](https://rebellionlabs.app/services/ai): ChatGPT Business, Claude Team or Microsoft Copilot set up remotely, connected to files and email where sensible, with an AI use policy and one 90-minute live online training session
 - [All services and prices](https://rebellionlabs.app/services)
 

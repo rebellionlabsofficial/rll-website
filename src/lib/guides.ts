@@ -20,7 +20,7 @@ function packagePrice(serviceId: string, name: string): string {
 
 const BUSINESS = packagePrice("websites", "Business website");
 const CLUB = packagePrice("clubs", "Club website");
-const GOLF = packagePrice("clubs", "Golf club website");
+const GOLF = packagePrice("golf", "Golf club website");
 const CARE_MONTH = euro(CARE.price);
 const CARE_YEAR = euro(CARE.yearlyPrice);
 
@@ -69,7 +69,7 @@ export const GUIDES: readonly Guide[] = [
       "DIY builders, freelancers and agencies compared, the running costs people forget, and what to check before you sign.",
     answer: `A small business website in Ireland usually costs from a few hundred euro to about €3,500 to build, with most quotes around €1,000, plus roughly €15 to €60 a month to keep it hosted, secure and up to date. A do-it-yourself website builder costs about €100 to €400 a year in cash, but you do the work. We charge ${BUSINESS} to set up a business website of up to six pages, plus ${CARE_MONTH} a month for care.`,
     published: "2026-12-07",
-    updated: "2026-12-07",
+    updated: "2026-12-08",
     sections: [
       {
         heading: "Where these figures come from",
@@ -131,8 +131,8 @@ export const GUIDES: readonly Guide[] = [
         ],
         bullets: [
           `Business website: ${BUSINESS} to set up, up to six pages`,
-          `Club website: ${CLUB} to set up`,
-          `Golf club website: ${GOLF} to set up`,
+          `Club website (GAA, rugby, soccer and similar clubs): ${CLUB} to set up`,
+          `Golf club website: ${GOLF} to set up, a bigger site with course, visitor, green-fee and society pages`,
           `Care: ${CARE_MONTH} a month (clubs can pay ${CARE_YEAR} a year)`,
         ],
       },
@@ -160,7 +160,7 @@ export const GUIDES: readonly Guide[] = [
       },
       {
         question: "How much does a website cost with Rebel Lion Labs?",
-        answer: `A business website of up to six pages is ${BUSINESS} to set up, a club website is ${CLUB}, and a golf club website is ${GOLF}. Care is ${CARE_MONTH} a month and comes with every website. No VAT is added.`,
+        answer: `A business website of up to six pages is ${BUSINESS} to set up, a club website is ${CLUB}, and a golf club website, with course, visitor, green-fee and society pages, is ${GOLF}. Care is ${CARE_MONTH} a month and comes with every website. No VAT is added.`,
       },
     ],
     next: { href: "/services/websites", label: "Our business websites" },
@@ -168,7 +168,7 @@ export const GUIDES: readonly Guide[] = [
   {
     slug: "club-website",
     path: "/guides/club-website",
-    metaTitle: "Does Your Club Need a Website? GAA, Rugby, Golf | RL Labs",
+    metaTitle: "Does Your Club Need a Website? GAA, Rugby, Soccer | RL Labs",
     metaDescription:
       "What a club website is for, what Foireann, Clubforce, ClubZap, Sportlomo and Club & County already do, what goes wrong, and your options with prices.",
     headline:
@@ -179,7 +179,7 @@ export const GUIDES: readonly Guide[] = [
     answer:
       "Most clubs need one place on the web that they control: a site that comes up when someone searches for the club, with how to join, who to contact, links to fixtures and registration, and the sponsors. Systems such as Foireann, Clubforce, ClubZap and Sportlomo handle registrations, payments and fixtures, so the website is a separate decision. You can use a platform's template, build it yourself or pay someone to look after it.",
     published: "2026-12-07",
-    updated: "2026-12-07",
+    updated: "2026-12-08",
     sections: [
       {
         heading: "What a club website is for",
@@ -226,7 +226,7 @@ export const GUIDES: readonly Guide[] = [
         paragraphs: [
           "Platform template. For GAA clubs, Club & County costs €45 a month with no set-up fee, and fixtures update automatically. You get a template design, and someone in the club still has to post the news.",
           "Do it yourself. A website builder costs about €100 to €400 a year in cash. It works well while the volunteer who runs it is there. Agree who holds the domain and the logins before you start.",
-          `A looked-after site, like ours. A club website is ${CLUB} to set up (golf clubs ${GOLF}), and care is ${CARE_MONTH} a month or ${CARE_YEAR} a year. We design it around your club, give your sponsors a proper page, link to the systems you already use and post the news you send us, as part of 30 minutes of changes a month. The domain is registered in the club's name. It doesn't pull fixtures in automatically: it links to wherever your club keeps them.`,
+          `A looked-after site, like ours. A club website is ${CLUB} to set up, and care is ${CARE_MONTH} a month or ${CARE_YEAR} a year. We design it around your club, give your sponsors a proper page, link to the systems you already use and post the news you send us, as part of 30 minutes of changes a month. The domain is registered in the club's name. It doesn't pull fixtures in automatically: it links to wherever your club keeps them.`,
           `Over three years, Club & County costs €1,620. Ours costs ${euro(SERVICES.find((s) => s.id === "clubs")!.price + 3 * CARE.yearlyPrice)} for a club website paid yearly. The difference is the design, the sponsors page and having someone who posts your news and keeps the site going when the committee changes.`,
         ],
       },

@@ -1,6 +1,8 @@
+import Link from "next/link";
 import ButtonLink from "@/components/ButtonLink";
 import CtaBand from "@/components/CtaBand";
 import Eyebrow from "@/components/Eyebrow";
+import Faqs from "@/components/Faqs";
 import Icon from "@/components/Icon";
 import JsonLd from "@/components/JsonLd";
 import ProcessSteps from "@/components/ProcessSteps";
@@ -29,7 +31,6 @@ const POINTS = [
 
 const GLANCE = [
   { label: "Club website", price: "€395", unit: "set-up" },
-  { label: "Golf club website", price: "€1,250", unit: "set-up" },
   { label: "Care, every site", price: "€49", unit: "a month" },
 ];
 
@@ -38,7 +39,6 @@ const SYSTEMS = [
   "Clubforce",
   "ClubZap",
   "Sportlomo",
-  "BRS Golf and other tee-booking systems",
 ];
 
 const PROBLEMS = [
@@ -131,7 +131,7 @@ export default function ClubsPage() {
               ))}
             </ul>
             <div className="rise rise-d3 mt-10 flex flex-wrap gap-3">
-              <ButtonLink href="/contact" size="lg">
+              <ButtonLink href="/contact?topic=clubs" size="lg">
                 {service.ask}
               </ButtonLink>
               <ButtonLink href="#prices" variant="secondary" size="lg">
@@ -163,6 +163,16 @@ export default function ClubsPage() {
             <p className="mt-6 text-sm leading-relaxed text-ink-muted">
               Care covers hosting, domain renewal, security updates, backups and
               up to 30 minutes of changes a month. No VAT is added.
+            </p>
+            <p className="mt-6 border-t border-line pt-6 text-sm leading-relaxed text-ink-soft">
+              Golf club? Golf club websites are a bigger build, with course,
+              visitor, green-fee and society pages.{" "}
+              <Link
+                href="/golf-clubs"
+                className="font-medium text-lion underline-offset-4 hover:underline"
+              >
+                See golf club websites
+              </Link>
             </p>
           </aside>
         </div>
@@ -346,17 +356,8 @@ export default function ClubsPage() {
               title="Questions about club websites"
             />
           </div>
-          <div className="reveal reveal-1 divide-y divide-line border-y border-line lg:col-span-8">
-            {page.faqs.map((faq) => (
-              <div key={faq.question} className="py-6">
-                <h3 className="text-lg font-semibold tracking-tight text-ink">
-                  {faq.question}
-                </h3>
-                <p className="mt-2 max-w-2xl leading-relaxed text-ink-soft">
-                  {faq.answer}
-                </p>
-              </div>
-            ))}
+          <div className="reveal reveal-1 lg:col-span-8">
+            <Faqs faqs={page.faqs} />
           </div>
         </div>
       </section>
@@ -366,7 +367,7 @@ export default function ClubsPage() {
         lead="The first chat is free, and you'll get a straight answer on whether we can help. We work with clubs all over Ireland."
         logo
       >
-        <ButtonLink href="/contact" variant="light" size="lg">
+        <ButtonLink href="/contact?topic=clubs" variant="light" size="lg">
           Send an enquiry
         </ButtonLink>
         <ButtonLink href="/services" variant="ghost-dark" size="lg">

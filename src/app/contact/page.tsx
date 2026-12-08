@@ -29,8 +29,8 @@ export default function ContactPage() {
           </h1>
           <p className="rise rise-d2 mt-8 max-w-md text-lg leading-relaxed text-ink-soft">
             Tell us a bit about your business or club and what you need. We&apos;ll
-            reply within two working days to set up a free chat, by phone, video
-            or over a coffee in Cork.
+            reply within two working days to set up a free chat, by phone or video
+            call.
           </p>
 
           <ul className="rise rise-d3 mt-12 space-y-3">
