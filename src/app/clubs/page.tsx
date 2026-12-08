@@ -165,8 +165,8 @@ export default function ClubsPage() {
               up to 30 minutes of changes a month. No VAT is added.
             </p>
             <p className="mt-6 border-t border-line pt-6 text-sm leading-relaxed text-ink-soft">
-              Golf club? Golf club websites are a bigger build, with course,
-              visitor, green-fee and society pages.{" "}
+              Golf club? Golf clubs are priced like businesses, at €995, with
+              course, visitor, green-fee and society pages.{" "}
               <Link
                 href="/golf-clubs"
                 className="font-medium text-lion underline-offset-4 hover:underline"

@@ -132,7 +132,7 @@ export const GUIDES: readonly Guide[] = [
         bullets: [
           `Business website: ${BUSINESS} to set up, up to six pages`,
           `Club website (GAA, rugby, soccer and similar clubs): ${CLUB} to set up`,
-          `Golf club website: ${GOLF} to set up, a bigger site with course, visitor, green-fee and society pages`,
+          `Golf club website: ${GOLF} to set up, the same as a business website, with course, visitor, green-fee and society pages`,
           `Care: ${CARE_MONTH} a month (clubs can pay ${CARE_YEAR} a year)`,
         ],
       },

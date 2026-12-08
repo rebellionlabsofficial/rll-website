@@ -23,7 +23,7 @@ import { breadcrumbs, faqPage, serviceNode } from "@/lib/structured-data";
 export const metadata = pageMetadata({
   title: "Prices: Business and Club Websites, and AI Set-up",
   description:
-    "Business websites €995, club websites €395, golf club websites €1,250 and AI set-up for your team €1,950. Care at €49 a month comes with every website.",
+    "Business and golf club websites €995, club websites €395 and AI set-up for your team €1,950. Care at €49 a month comes with every website.",
   path: "/services",
 });
 

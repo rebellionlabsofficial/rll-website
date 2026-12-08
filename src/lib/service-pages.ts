@@ -182,7 +182,7 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
     path: "/golf-clubs",
     metaTitle: "Golf Club Websites in Ireland, Looked After | RL Labs",
     metaDescription:
-      "Golf club websites that sell green fees, societies and memberships, work with BRS Golf or MasterScoreboard, and are looked after for €49 a month. €1,250 set-up.",
+      "Golf club websites that sell green fees, societies and memberships, work with BRS Golf or MasterScoreboard, and are looked after for €49 a month. €995 set-up.",
     eyebrow: "Golf club websites",
     heading: ["A golf club website that's", "looked after."],
     intro:
@@ -249,12 +249,12 @@ export const SERVICE_PAGES: readonly ServicePage[] = [
       {
         question: "How much does a golf club website cost?",
         answer:
-          "A golf club website is €1,250 to set up. Care is €49 a month, or €588 a year. We're not registered for VAT, so no VAT is added. Anything unusual gets a written quote before any work starts.",
+          "A golf club website is €995 to set up, the same as a business website. Care is €49 a month, or €588 a year. We're not registered for VAT, so no VAT is added. Anything unusual gets a written quote before any work starts.",
       },
       {
-        question: "Why does a golf club website cost more than other club websites?",
+        question: "Why is a golf club priced like a business?",
         answer:
-          "Because it's a bigger site doing a different job. A GAA or rugby club site is mainly news, fixtures links and sponsors for members. A golf club site also sells green fees, society outings and memberships to visitors, so it has course, visitor, green-fee, society and membership pages, built around your tee booking.",
+          "Because a golf club website does a business's job. It sells green fees, society outings and memberships to visitors, so it has course, visitor, green-fee, society and membership pages, built around your tee booking. That's the same work as a business website, so it's the same €995. GAA, rugby and soccer club sites are run by volunteers and are mainly news, fixtures links and sponsors for members, so they're priced lower.",
       },
       {
         question: "Do you replace BRS Golf or MasterScoreboard?",
@@ -403,7 +403,7 @@ export const CORK_PAGE: ServicePage = {
     {
       heading: "Club websites in Cork",
       paragraphs: [
-        "We also build websites for GAA, rugby and soccer clubs, at €395 to set up, working with Foireann, Clubforce, ClubZap and Sportlomo. Golf clubs have their own, bigger package, with course, visitor and green-fee pages.",
+        "We also build websites for GAA, rugby and soccer clubs, at €395 to set up, working with Foireann, Clubforce, ClubZap and Sportlomo. Golf clubs are priced like businesses, at €995, with course, visitor and green-fee pages.",
       ],
       link: { href: "/clubs", label: "Club websites" },
     },
@@ -416,7 +416,7 @@ export const CORK_PAGE: ServicePage = {
     {
       question: "How much does a website cost in Cork?",
       answer:
-        "With us, a business website of up to six pages is €995 to set up, plus care at €49 a month for hosting, domain renewal, security updates, backups and up to 30 minutes of changes a month. Club websites for GAA, rugby and soccer clubs are €395. Golf club websites, which add course, visitor, green-fee and society pages, are €1,250. Prices across Ireland vary widely, from a few hundred euro for a template site to several thousand for a large custom build. We're not registered for VAT, so no VAT is added.",
+        "With us, a business website of up to six pages is €995 to set up, plus care at €49 a month for hosting, domain renewal, security updates, backups and up to 30 minutes of changes a month. Club websites for GAA, rugby and soccer clubs are €395. Golf club websites are €995, the same as a business website. Prices across Ireland vary widely, from a few hundred euro for a template site to several thousand for a large custom build. We're not registered for VAT, so no VAT is added.",
     },
     {
       question: "Are you based in Cork?",

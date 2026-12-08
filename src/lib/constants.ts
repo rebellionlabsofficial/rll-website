@@ -136,7 +136,7 @@ export const SERVICES = [
     title: "Golf club websites",
     ask: "Ask about a golf club website",
     summary:
-      "A bigger site for golf clubs: it sells green fees, society outings and memberships to visitors, works with your tee booking, and someone keeps looking after it.",
+      "A website that does a business's job: it sells green fees, society outings and memberships to visitors, works with your tee booking, and someone keeps looking after it.",
     includes: [
       "Course, visitor and green-fee pages, with your booking button where visitors look for it",
       "Society and group outing, membership and competition pages",
@@ -147,10 +147,10 @@ export const SERVICES = [
     packages: [
       {
         name: "Golf club website",
-        price: 1250,
+        price: 995,
         unit: "set-up",
         description:
-          "Course, visitor, green-fee, society and membership pages, plus your tee-booking link.",
+          "Course, visitor, green-fee, society and membership pages, plus your tee-booking link. The same price as a business website.",
       },
       {
         name: "Care",
@@ -159,8 +159,8 @@ export const SERVICES = [
         description: `${CARE.summary} Clubs can pay yearly: €${CARE.yearlyPrice}.`,
       },
     ],
-    price: 1250,
-    priceLine: "€1,250 set-up, then €49 a month for care",
+    price: 995,
+    priceLine: "€995 set-up, then €49 a month for care",
     extra:
       "Care at €49 a month comes with every website. Anything unusual gets a written quote.",
   },
